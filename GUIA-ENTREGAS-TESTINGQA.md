@@ -2,7 +2,7 @@
 
 **Alumna:** Ariane Somoza (`arianesomoza`)  
 **Repositorio principal:** https://github.com/arianesomoza/minimoda-entrega  
-**Rama actual:** `main` (única rama en remoto `origin`)
+**Ramas actuales:** `main` y `clase-06-api` en remoto `origin`
 
 Esta guía reúne el estado real de tu repositorio `minimoda-entrega` frente a las consignas del curso **TestingAI (AcademiaQA)** y los pasos concretos que te quedan por completar con tu propia cuenta/sesión antes de cerrar la entrega.
 
@@ -41,7 +41,7 @@ De acuerdo con `README.md` de `minimoda-entrega` y las guías oficiales revisada
 
 ## 3. Pasos en repositorios propios (GitHub)
 
-Actualmente `https://github.com/arianesomoza/minimoda-entrega` tiene **una sola rama (`main`)** con todas las carpetas reunidas. Revisá estos puntos según cada consigna (A a E):
+Actualmente `https://github.com/arianesomoza/minimoda-entrega` tiene la rama `main` con todas las carpetas reunidas y la rama `clase-06-api` ya subida en `origin` (lista para abrir el PR sin mergear). Revisá estos puntos según cada consigna (A a E):
 
 ### A. Clase 6 — Rama `clase-06-api` y PR abierto sin mergear
 La guía oficial (`practicas/clase-06/practica-clase6.md`, ítems 9.4 y F.3) pide:
@@ -74,7 +74,7 @@ La guía oficial (`clase-01/README.md` en `upstream/main`) pide hacer **Fork** d
 - [ ] Confirmar con la docente o el grupo que la entrega unificada en `minimoda-entrega` es válida en lugar de un fork, o bien pegar en Telegram el link directo `https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-01`.
 
 ### E. Verificación general del repositorio `arianesomoza/minimoda-entrega`
-- [x] Confirmado que el remoto es `https://github.com/arianesomoza/minimoda-entrega.git` y que los textos del repo no contienen referencias a otros usuarios (`Kenyi001`/`Dax`).
+- [x] Confirmado que el remoto es `https://github.com/arianesomoza/minimoda-entrega.git` y que los textos del repo están actualizados a nombre de `arianesomoza`.
 - [ ] Confirmar en GitHub que el repositorio `arianesomoza/minimoda-entrega` sea **público** (visible para docentes y compañeros sin iniciar sesión).
 - [ ] Tras completar los pendientes locales (Sección 5), subir las capturas con `git add`, `git commit` y `git push origin main`. Excepción: el informe de Clase 6 con números reales de issues va **solo** en la rama `clase-06-api` (Sección 3A).
 - [ ] Cuando los issues/PR estén hechos, actualizar el [README.md](README.md) raíz: tabla de índice (filas de Clases 6 y 7), línea «Issues documentados…», y los pendientes (Telegram y validación de KPI de la Clase 9).
@@ -104,7 +104,7 @@ En [clase-06/informe-api-y-carga.md](clase-06/informe-api-y-carga.md) figuran do
 - [ ] Anotar los números reales asignados por GitHub y actualizarlos en [clase-06/informe-api-y-carga.md](clase-06/informe-api-y-carga.md) (sección «3. Issues») **solo en la rama `clase-06-api`** (ver Sección 3A) y citarlos en la descripción del PR.
 
 ### C. Clase 7 — Issues en tu repo propio `arianesomoza/minimoda-entrega` (PENDIENTE)
-En [clase-07-accesibilidad/README.md](clase-07-accesibilidad/README.md) figuran documentados como `#1`, `#2` y `#3` (numeración heredada), pero **tenés que crearlos en `https://github.com/arianesomoza/minimoda-entrega/issues`**:
+En [clase-07-accesibilidad/README.md](clase-07-accesibilidad/README.md) figuran documentados con los números secuenciales `#5`, `#6` y `#7` (después de los issues `#1`–`#3` y el PR `#4` de Clase 6), y **tenés que crearlos en `https://github.com/arianesomoza/minimoda-entrega/issues`**:
 - [ ] Crear etiqueta `accesibilidad` y etiqueta `visual` en `arianesomoza/minimoda-entrega` (*Issues → Labels*).
 - [ ] **Issue D (`accesibilidad`):** `El foco no se ve y el banner de cookies lo tapa` — criterios WCAG 2.2 `2.4.7 Foco visible (AA)` y `2.4.11 Foco no oscurecido (AA)`, pasos sin aceptar cookies, resultado obtenido/esperado, impacto y aclarar que **Lighthouse no lo detectó**. (Evidencia en `clase-07-accesibilidad/evidencias/capturas/teclado-email-tapado.png`).
 - [ ] **Issue E (`accesibilidad`):** `«Comprar ahora» no se puede usar con teclado` — criterios WCAG 2.2 `2.1.1 Teclado (A)` y `4.1.2 Nombre, función, valor (A)`, `<div onclick>` sin foco ni rol de botón, impacto y aclarar que **Lighthouse no lo detectó**.
@@ -140,10 +140,10 @@ Ya está probada la conexión sin sesión en `clase-2-mcp/evidencia/06-cli-mcp.p
 - [ ] Registrar el servidor `casos-de-prueba` en tu CLI (elegí Codex CLI o Claude Code):
   ```bash
   # En Codex CLI (reemplazá por la ruta absoluta de server.mjs en tu PC):
-  codex mcp add casos-de-prueba -- node "D:\Y) Programando\webeando\minimoda\minimoda-entrega\clase-2-mcp\mcp-casos-de-prueba\server.mjs"
+  codex mcp add casos-de-prueba -- node "<ruta-de-tu-repo>/clase-2-mcp/mcp-casos-de-prueba/server.mjs"
 
   # O en Claude Code:
-  claude mcp add -s user casos-de-prueba -- node "D:\Y) Programando\webeando\minimoda\minimoda-entrega\clase-2-mcp\mcp-casos-de-prueba\server.mjs"
+  claude mcp add -s user casos-de-prueba -- node "<ruta-de-tu-repo>/clase-2-mcp/mcp-casos-de-prueba/server.mjs"
   ```
 - [ ] Iniciar la CLI con tu sesión logueada (`codex` o `claude`), ejecutar `/mcp` en el chat de la CLI para ver la pantalla con `casos-de-prueba` conectado y sus tools (`crear_caso_prueba`, `listar_casos`).
 - [ ] Guardar la captura como `clase-2-mcp/evidencia/08-mcp-mi-cli.png`.

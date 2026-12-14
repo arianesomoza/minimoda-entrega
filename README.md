@@ -15,7 +15,7 @@ Soy Ariane Somoza (arianesomoza). Este es mi repo de entrega del curso **Testing
 | 5 | Onboarding: kit vs. app | [clase-05-onboarding/](clase-05-onboarding/) | Lista · suite y run en Qase (MM-4 a MM-6, run 1 Failed) · issues #15 a #19 |
 | 6 | API y carga (Bruno + k6) | [clase-06/](clase-06/) · PR abierto sin mergear, rama `clase-06-api` | Lista · issues #1 a #3 (`api`, `api`, `performance`) |
 | 7 | Accesibilidad y testing visual | [clase-07-accesibilidad/](clase-07-accesibilidad/) | Lista · issues #5 a #7 · probado con el lector de pantalla Orca |
-| Extra | Sitio MiniModa con diseño de tienda | [sitio-minimoda/](sitio-minimoda/) | HTML, CSS y JS sin dependencias · se abre con `index.html` |
+| Extra | Sitio MiniModa con diseño de tienda *(no es parte de las consignas)* | [sitio-minimoda/](sitio-minimoda/) | Extra (HTML, CSS y JS sin dependencias) · todas las pruebas y entregas del curso usan [minimoda-navy.vercel.app](https://minimoda-navy.vercel.app/) |
 | 8 | SQL para QA | [clase-08-sql/](clase-08-sql/) | Lista · defectos D-1 (MODA15) y D-2 (stock negativo) en Qase, Major, Open |
 | 9 | Reporte de métricas | [reportes-qa/](reportes-qa/) | KPI + informe de Data Studio ([lector](https://datastudio.google.com/reporting/dc8959cc-8a3f-4ef1-8c2f-5b2420379486/page/TlJ0C)) |
 

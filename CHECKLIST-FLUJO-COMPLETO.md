@@ -1,6 +1,6 @@
 # Flujo completo TestingAI aplicado a mi repo
 
-Es el mismo orden que siguió Kenyi, con el estado real de [minimoda-entrega](https://github.com/arianesomoza/minimoda-entrega).
+Flujo completo del curso con el estado real de [minimoda-entrega](https://github.com/arianesomoza/minimoda-entrega).
 Detalle y comandos: [GUIA-ENTREGAS-TESTINGQA.md](GUIA-ENTREGAS-TESTINGQA.md). Textos de los issues: [ISSUES-PARA-CREAR.md](ISSUES-PARA-CREAR.md).
 
 Leyenda: `[x]` ya está en el repo · `[ ]` lo tenés que hacer vos con tu cuenta.
@@ -35,9 +35,9 @@ Leyenda: `[x]` ya está en el repo · `[ ]` lo tenés que hacer vos con tu cuent
 7. [ ] Pegar en Telegram los links de la tabla de arriba.
 
 ## Cierre y certificado
-Los pasos de abajo no los puedo ver ni hacer desde acá (son de la plataforma y de GitHub con tu cuenta). La lista que me pasaste dice que Kenyi ya los hizo; los tuyos hay que confirmarlos.
+Los pasos de abajo no se pueden verificar ni ejecutar automáticamente (dependen de la plataforma Academia QA y de acciones manuales en GitHub):
 - [ ] Mensaje final en Telegram: «Hola, comparto mi repo con las tareas de las clases 1 a 9: https://github.com/arianesomoza/minimoda-entrega. En el README está cómo hice cada una.»
 - [ ] Llenar la [encuesta de satisfacción](https://docs.google.com/forms/d/e/1FAIpQLSdODu7Oba2HoCxl2bTrUaIJPFqFQx5eh8UDgX905oXnxts2BQ/viewform).
-- [ ] Abrir tu propio PR con tu testimonio en https://github.com/Simonethg/testimonios (el PR #3 de la lista es el de Kenyi).
+- [ ] Abrir tu propio PR con tu testimonio en https://github.com/Simonethg/testimonios.
 - [ ] Hacer el test final en la plataforma (23 preguntas, 80 % para aprobar, 10 intentos) y pegar ahí el link de tu PR del testimonio.
 - [ ] Con «Aprobado», tocar **CERTIFÍCATE** y descargar tu certificado.

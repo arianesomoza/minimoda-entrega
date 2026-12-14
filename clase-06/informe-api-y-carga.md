@@ -25,11 +25,11 @@ Comando: `cd clase-06/coleccion && bru run --env local` (entorno `local`: `baseU
 La primera solicitud (`00 Reset datos locales`) hace `POST /reset` en la API local para que cada corrida arranque con los mismos datos.
 
 ## 3. Issues
-- #5 · POST /pedidos con email inválido devuelve 500 sin el esquema Error (contrato: 400) · etiqueta `api`
-- #6 · POST /carritos/{id}/items acepta cantidad 0 y responde 201 (contrato: 400, minimum 1) · etiqueta `api`
-- #7 · GET /productos/buscar: p95 = 402 ms con 20 VU, supera el umbral de 300 ms del contrato · etiqueta `performance`
+- #1 · POST /pedidos con email inválido devuelve 500 sin el esquema Error (contrato: 400) · etiqueta `api`
+- #2 · POST /carritos/{id}/items acepta cantidad 0 y responde 201 (contrato: 400, minimum 1) · etiqueta `api`
+- #3 · GET /productos/buscar: p95 = 402 ms con 20 VU, supera el umbral de 300 ms del contrato · etiqueta `performance`
 
-Otras diferencias encontradas que **no** abrí como issue aparte (la guía pide 2), pero quedan registradas: C1 (`GET /productos/999` → 200 con `producto: null` en vez de 404), C3 (`max` no es inclusivo) y C4 (`precioUnitario` como string, mencionado dentro del #6).
+Otras diferencias encontradas que **no** abrí como issue aparte (la guía pide 2), pero quedan registradas: C1 (`GET /productos/999` → 200 con `producto: null` en vez de 404), C3 (`max` no es inclusivo) y C4 (`precioUnitario` como string, mencionado dentro del #2).
 
 ## 4. Preguntas para el equipo
 - `POST /pedidos` con la misma `Idempotency-Key` y **otro** cuerpo responde 422 según el contrato, pero no dice **cuánto tiempo** se guarda la clave. ¿Vence?
@@ -61,7 +61,7 @@ Antes de cargar, la colección confirmó que la búsqueda responde 200 (C7).
 
 Fuente de cada número: líneas `http_req_duration` (p90/p95), `http_req_failed` y `http_reqs` de `k6/resultados/resumen-1-vu.txt`, `resumen-5-vu.txt` y `resumen-20-vu.txt`. Reporte HTML: `k6/resultados/reporte-20-vu.html`.
 
-**Conclusión:** con 5 VU (línea base) el p95 fue 49,97 ms; con 20 VU fue 402,35 ms, por encima del umbral de 300 ms que el propio contrato fija para 20 usuarios (issue #7). La tasa de error fue 0 % en las tres corridas y todos los checks pasaron (1160 de 1160 con 20 VU). El salto no es gradual: entre 1 y 5 VU el p95 casi no cambia (49 → 50 ms), y con 20 VU la mediana sube de ~39 ms a 350,84 ms, así que el tiempo crece con la concurrencia y no con el volumen de cada respuesta.
+**Conclusión:** con 5 VU (línea base) el p95 fue 49,97 ms; con 20 VU fue 402,35 ms, por encima del umbral de 300 ms que el propio contrato fija para 20 usuarios (issue #3). La tasa de error fue 0 % en las tres corridas y todos los checks pasaron (1160 de 1160 con 20 VU). El salto no es gradual: entre 1 y 5 VU el p95 casi no cambia (49 → 50 ms), y con 20 VU la mediana sube de ~39 ms a 350,84 ms, así que el tiempo crece con la concurrencia y no con el volumen de cada respuesta.
 
 **Hipótesis para seguir:**
 1. La búsqueda procesa las solicitudes de a una (cola) o hace trabajo síncrono costoso, y con 20 en paralelo se acumula espera. Prueba: correr 10 y 15 VU y ver si el p95 crece en escalón o en forma lineal con los VU.
