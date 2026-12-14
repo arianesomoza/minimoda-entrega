@@ -2,7 +2,13 @@
 
 Repo: https://github.com/arianesomoza/minimoda-entrega/issues/new
 
-Orden: primero las etiquetas, después los 3 issues de la Clase 6 (el PR los necesita) y por último los 3 de la Clase 7.
+**El orden importa porque GitHub numera issues y PR en una sola secuencia.** Los README ya apuntan a estos números:
+
+1. Issues A, B, C (Clase 6) → quedan como **#1, #2, #3**.
+2. Pull request `clase-06-api` → queda como **#4** (no mergear).
+3. Issues D, E, F (Clase 7) → quedan como **#5, #6, #7**.
+
+Antes de todo, crear las etiquetas.
 
 **Etiquetas a crear** (Issues → Labels → New label): `api`, `performance`, `accesibilidad`, `visual`.
 

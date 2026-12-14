@@ -1,4 +1,4 @@
-# Clase 7 · Accesibilidad y testing visual · Ficha «Campera polar infantil»
+﻿# Clase 7 · Accesibilidad y testing visual · Ficha «Campera polar infantil»
 
 **Alumna:** Ariane Somoza (arianesomoza) · **Fecha de las pruebas:** lunes 30 de noviembre de 2026, 11:47–11:55 (hora de Bolivia, UTC-4)
 
@@ -84,6 +84,6 @@ Además, Orca anuncia los talles como «2 toggle button not pressed», …, «6 
 
 | Issue | Tipo | Hallazgo |
 |---|---|---|
-| #1 El foco no se ve y el banner de cookies lo tapa | accesibilidad | #8 y #9 |
-| #2 «Comprar ahora» no se puede usar con teclado | accesibilidad | #10 |
-| #3 v2: «Agregar al carrito» desaparece en 375 px | visual | V1 |
+| [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5) El foco no se ve y el banner de cookies lo tapa | accesibilidad | #8 y #9 |
+| [#6](https://github.com/arianesomoza/minimoda-entrega/issues/6) «Comprar ahora» no se puede usar con teclado | accesibilidad | #10 |
+| [#7](https://github.com/arianesomoza/minimoda-entrega/issues/7) v2: «Agregar al carrito» desaparece en 375 px | visual | V1 |

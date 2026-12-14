@@ -13,12 +13,13 @@ Soy Ariane Somoza (arianesomoza). Este es mi repo de entrega del curso **Testing
 | 3 | Seguridad de agentes de IA | [auditoria-agente-minimoda/](auditoria-agente-minimoda/) | Lista |
 | 4 | Checkout automatizado con Playwright | [clase-04/](clase-04/) | Lista · 3 passed · permisos y hooks probados · faltan capturas con mi sesión de la CLI |
 | 5 | Onboarding: kit vs. app | [clase-05-onboarding/](clase-05-onboarding/) | Lista · suite y run en Qase (MM-4 a MM-6, run 1 Failed) · issues #15 a #19 |
-| 6 | API y carga (Bruno + k6) | [clase-06/](clase-06/) | Lista · incluida directamente en `main` para la entrega |
-| 7 | Accesibilidad y testing visual | [clase-07-accesibilidad/](clase-07-accesibilidad/) | Lista · probado con el lector de pantalla Orca |
+| 6 | API y carga (Bruno + k6) | [clase-06/](clase-06/) · PR abierto sin mergear, rama `clase-06-api` | Lista · issues #1 a #3 (`api`, `api`, `performance`) |
+| 7 | Accesibilidad y testing visual | [clase-07-accesibilidad/](clase-07-accesibilidad/) | Lista · issues #5 a #7 · probado con el lector de pantalla Orca |
+| Extra | Sitio MiniModa con diseño de tienda | [sitio-minimoda/](sitio-minimoda/) | HTML, CSS y JS sin dependencias · se abre con `index.html` |
 | 8 | SQL para QA | [clase-08-sql/](clase-08-sql/) | Lista · defectos D-1 (MODA15) y D-2 (stock negativo) en Qase, Major, Open |
 | 9 | Reporte de métricas | [reportes-qa/](reportes-qa/) | KPI + informe de Data Studio ([lector](https://datastudio.google.com/reporting/dc8959cc-8a3f-4ef1-8c2f-5b2420379486/page/TlJ0C)) |
 
-Issues documentados en las entregas: Clase 7 (accesibilidad y visual, en [clase-07-accesibilidad/README.md](clase-07-accesibilidad/README.md)) · Clase 6 (API y performance, en [clase-06/informe-api-y-carga.md](clase-06/informe-api-y-carga.md)) · Clase 5 (#15 a #19 en `Simonethg/minimoda-test`).
+Issues de este repo: [Clase 6](https://github.com/arianesomoza/minimoda-entrega/issues/1) (#1 a #3, `api` y `performance`; el PR #4 queda abierto sin mergear) · [Clase 7](https://github.com/arianesomoza/minimoda-entrega/issues/5) (#5 a #7, `accesibilidad` y `visual`). Clase 5: #15 a #19 en `Simonethg/minimoda-test`. Los textos están en [ISSUES-PARA-CREAR.md](ISSUES-PARA-CREAR.md).
 
 ## Entregas (qué pedía cada tarea y dónde quedó)
 
@@ -80,7 +81,7 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
 - **Lo que entregué:**
   - `clase-06/informe-api-y-carga.md`, `coleccion/` (Bruno), `resultados/coleccion.txt` (12 de 21 OK)
   - `clase-06/k6/carga.js` y `k6/resultados/` (p95 402,35 ms con 20 VU)
-  - Issues documentados (`api` y `performance`): 500 con email inválido, cantidad 0 y p95 con 20 VU
+  - Issues #1 (500 con email inválido), #2 (cantidad 0) y #3 (p95 con 20 VU) en este repo
 - **Enlace de entrega:** https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-06
 - **Estado:** ✅ Completo. En este repositorio de entrega se incluye directamente en `main` (`clase-06/`). Qase es opcional.
 
@@ -90,7 +91,7 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
   - `clase-07-accesibilidad/README.md` (16 hallazgos de accesibilidad + 4 visuales)
   - `evidencias/` (Lighthouse, axe, árbol de accesibilidad, 20 capturas), `scripts/`
   - `evidencias/lector-orca/`: sesión real con el lector de pantalla **Orca 48.1** + Chrome (lo que dijo con Tab, con las teclas G y B, al agregar al carrito y con un email inválido)
-  - Issues documentados: #1 y #2 (`accesibilidad`) y #3 (`visual`) en [clase-07-accesibilidad/README.md](clase-07-accesibilidad/README.md)
+  - Issues #5 y #6 (`accesibilidad`) y #7 (`visual`), enlazados en [clase-07-accesibilidad/README.md](clase-07-accesibilidad/README.md)
 - **Enlace de entrega:** https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-07-accesibilidad
 - **Estado:** ✅ Completo. El lector fue Orca en Linux, sin audio: se grabó lo que mandó a la voz. Confirmó 7 hallazgos: carrito «button.» sin nombre, «Unlabeled image», «IMG_2041.jpg image», «btn-primary button.», «Comprar ahora» fuera de Tab, email sin error anunciado y el aviso del carrito no anunciado. Repetirlo con Narrador o NVDA es opcional.
 
@@ -175,7 +176,7 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
 - **Resultados clave:**
   - **Bruno:** 12 de 21 aserciones OK; fallan C1, C2, C3, C4 (parcial) y C6.
   - **k6:** p95 de 49,33 ms con 1 VU y de 49,97 ms con 5 VU, pero **402,35 ms con 20 VU**, que supera el umbral de 300 ms. Hubo 0 % de errores y 1160 de 1160 checks con 20 VU.
-  - **Issues documentados:** 500 con email inválido, acepta cantidad 0 y p95 con 20 VU (detalle en [clase-06/informe-api-y-carga.md](clase-06/informe-api-y-carga.md)).
+  - **Issues:** #1 (500 con email inválido), #2 (acepta cantidad 0) y #3 (p95 con 20 VU), detallados en el informe de la rama `clase-06-api`.
 - **Límites:** k6 y la API corrieron en la misma máquina, con una corrida por perfil.
 - **Dónde está:** [clase-06/](clase-06/) directamente en `main` en este repositorio de entrega.
 - **Pendiente:** cargar los casos en Qase, que es opcional.
@@ -193,7 +194,7 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
     - el modal no recibe el foco y no se cierra con Esc;
     - con 375 px y zoom al 200 % aparece scroll horizontal.
   - En la **v2, en 375 px, desaparece «Agregar al carrito»**, un cambio que nadie pidió. Lighthouse no lo detectó.
-  - **Issues documentados:** #1 y #2 (accesibilidad) y #3 (visual) en [clase-07-accesibilidad/README.md](clase-07-accesibilidad/README.md).
+  - **Issues:** #5 y #6 (accesibilidad) y #7 (visual), enlazados en [clase-07-accesibilidad/README.md](clase-07-accesibilidad/README.md).
 - **Lector de pantalla:** recorrí la ficha con **Orca 48.1** y Chrome en Linux y grabé lo que dijo (sin audio). Confirmó 7 hallazgos, por ejemplo «btn-primary button.» en «Agregar al carrito» y ningún anuncio al aparecer «Producto agregado al carrito». También usé el árbol de accesibilidad de Chrome.
 - **Dónde está:** [clase-07-accesibilidad/](clase-07-accesibilidad/) (tabla de hallazgos, reportes de Lighthouse y axe, sesión de Orca, capturas y scripts).
 - **Pendiente:** ninguno obligatorio. Opcional: repetirlo con Narrador o NVDA en Windows.

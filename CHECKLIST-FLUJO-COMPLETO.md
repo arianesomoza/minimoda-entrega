@@ -26,12 +26,12 @@ Leyenda: `[x]` ya está en el repo · `[ ]` lo tenés que hacer vos con tu cuent
 | 9 | `reportes-qa/` | [x] KPI, PDF, Data Studio | [ ] validar los KPI con un compañero | https://github.com/arianesomoza/minimoda-entrega/tree/main/reportes-qa |
 
 ## Orden recomendado para lo que falta
-1. [ ] Crear las 4 etiquetas y los 3 issues de la Clase 6 (ver `ISSUES-PARA-CREAR.md`) y anotar sus números.
-2. [ ] Crear la rama `clase-06-api`, actualizar los números en `clase-06/informe-api-y-carga.md` **solo en esa rama**, hacer push y abrir el PR (base `main`, descripción `Relacionado con #n1, #n2, #n3`). No mergear.
-3. [ ] Crear los 3 issues de la Clase 7 y actualizar la tabla «Issues abiertos» de `clase-07-accesibilidad/README.md`.
+1. [ ] Crear las 4 etiquetas y los 6 issues **en el orden de `ISSUES-PARA-CREAR.md`**: issues de la Clase 6 (#1 a #3), después el PR (#4), después los de la Clase 7 (#5 a #7).
+2. [x] La rama `clase-06-api` ya está subida con el informe apuntando a #1, #2 y #3. [ ] Falta abrir el PR en GitHub (base `main`, compare `clase-06-api`, descripción `Relacionado con #1, #2, #3`). No mergear.
+3. [x] El README de la Clase 7 y el README raíz ya apuntan a #5 a #7.
 4. [ ] Hacer las capturas de CLI de las clases 2 y 4.
 5. [ ] Validar los KPI de la Clase 9 con un compañero y anotarlo en `reportes-qa/README.md`.
-6. [ ] Actualizar el `README.md` raíz (clases 6 y 7, pendientes).
+6. [x] README raíz actualizado.
 7. [ ] Pegar en Telegram los links de la tabla de arriba.
 
 ## Cierre y certificado
