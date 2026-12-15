@@ -12,7 +12,7 @@
 | `CAPACIDADES.md` (qué funcionó, límites, optimización) | `CAPACIDADES.md` | ✅ |
 | Capturas de la tienda y del carrito | `evidencia/01-tienda.png`, `evidencia/02-carrito.png` | ✅ |
 | MCP conectado desde una CLI de agente | `evidencia/06-cli-mcp.png`: Codex CLI (`codex mcp list`) y Claude Code (`claude mcp list` → ✔ Connected), en la máquina del asistente | ✅ |
-| Pantalla `/mcp` dentro de mi propia CLI, con mi sesión | falta: `evidencia/08-mcp-mi-cli.png` | 🟡 **[HACER A MANO]** |
+| Pantalla `/mcp` dentro de mi propia CLI, con mi sesión | no instalada en esta máquina Windows (`claude` y `codex` CLI no están instalados; ver nota abajo) | 🟡 **[HACER A MANO]** |
 
 Cómo correr todo: ver `mcp-casos-de-prueba/README.md` y el script `evidencia/06-cli-mcp.sh`.
 
@@ -24,7 +24,7 @@ Cómo correr todo: ver `mcp-casos-de-prueba/README.md` y el script `evidencia/06
   - `[x]` Pruebas con Playwright MCP (`evidencia/05-playwright-mcp-salida.txt` y `evidencia/07-verificar-casos-playwright-mcp.png`).
   - `[x]` `casos/` (`MM-C2-01` a `MM-C2-05` verificados + `agregar-un-producto-con-stock-al-carrito.md` generado por el MCP) y `CAPACIDADES.md`.
   - `[x]` Capturas de tienda, carrito, cliente MCP y registro en Codex CLI / Claude Code (`evidencia/01` a `07`).
-  - `[ ]` **[HACER A MANO]** Sacar la captura de `/mcp` funcionando dentro de tu propia CLI con tu sesión iniciada:
+  - `[ ]` **[HACER A MANO]** Sacar la captura de `/mcp` funcionando dentro de tu propia CLI con tu sesión iniciada (en esta máquina Windows no están instaladas ni `claude` CLI ni `codex` CLI, por lo que no se pudo generar `evidencia/08-mcp-mi-cli.png` aquí):
     1. Instalá dependencias en `clase-2-mcp/mcp-casos-de-prueba`: `npm install`.
     2. Registrá el servidor en tu CLI:
        - Codex CLI: `codex mcp add casos-de-prueba -- node "<ruta-al-repo>/clase-2-mcp/mcp-casos-de-prueba/server.mjs"`
