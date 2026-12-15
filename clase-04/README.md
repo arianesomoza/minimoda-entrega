@@ -1,6 +1,6 @@
 # Clase 4 · MiniModa: checkout automatizado con Playwright
 
-TestingAI · AcademiaQA · Práctica de la Clase 4 (guía v7). Entregada en `main` de este repositorio; `npx playwright test tests/pago.spec.ts` dio **3 passed**.
+TestingAI · AcademiaQA · Práctica de la Clase 4 (guía v7). Rama de entrega `clase-04-checkout` (PR hacia `main`) con `tests/pago.spec.ts` (**3 passed**), `AGENTS.md`, skill `caso-a-playwright` y hooks en `.cursor/` y `.claude/`.
 
 Demo bajo prueba: https://minimoda-navy.vercel.app/checkout (pública, datos sintéticos).
 
