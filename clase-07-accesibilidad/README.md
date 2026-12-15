@@ -47,12 +47,12 @@ Solo van los hallazgos confirmados en la página (regla de la clase).
 
 ### Visual / responsive (v1 vs v2)
 
-| # | Hallazgo | Tipo | Cómo lo encontré | ¿Lo detectó Lighthouse? |
+| # | Hallazgo | Criterio WCAG 2.2 | Cómo lo encontré | ¿Lo detectó Lighthouse? |
 |---|---|---|---|---|
-| V1 | **En v2, en 375 px desaparece el botón «Agregar al carrito».** La regla nueva `@media (max-width:599px){.acciones .btn-primario{display:none}}` no fue pedida (MM-217 solo pedía el banner). En celular el usuario no puede agregar al carrito | Regresión visual / funcional no pedida | Comparación de capturas `v1-375.png` vs `v2-375.png`, `display:none` medido, y diff del HTML. En el árbol v2 375 ya no existe el botón | **No**. Al revés: Lighthouse móvil en v2 deja de marcar el error #4 porque el botón ya no existe, y el puntaje queda igual (71) |
-| V2 | El banner «Envío gratis» (cambio pedido) aparece arriba a la izquierda de la foto en 375, 768 y 1280 px | Cambio pedido, OK | Capturas v2 | n/a |
-| V3 | En 768 px (v1 y v2) los botones «Agregar al carrito» y «Comprar ahora» quedan en posición absoluta encima del precio de oferta y del texto de stock (se lee «$ 31.50…» y «actualiza…») | Defecto visual responsive (existe en las dos versiones) | Captura `v1-768-pantalla.png` + solapamiento medido | **No** |
-| V4 | En 375 px la franja de promoción corta el texto (necesita 80 px y tiene 34) | Defecto visual | Captura `v1-375-pantalla.png` | **No** |
+| V1 | **En v2, en 375 px desaparece el botón «Agregar al carrito».** La regla nueva `@media (max-width:599px){.acciones .btn-primario{display:none}}` no fue pedida (MM-217 solo pedía el banner). En celular el usuario no puede agregar al carrito | No aplica (regresión visual) | Comparación de capturas `v1-375.png` vs `v2-375.png`, `display:none` medido, y diff del HTML. En el árbol v2 375 ya no existe el botón | **No**. Al revés: Lighthouse móvil en v2 deja de marcar el error #4 porque el botón ya no existe, y el puntaje queda igual (71) |
+| V2 | El banner «Envío gratis» (cambio pedido) aparece arriba a la izquierda de la foto en 375, 768 y 1280 px | No aplica (cambio pedido, OK) | Capturas v2 | n/a |
+| V3 | En 768 px (v1 y v2) los botones «Agregar al carrito» y «Comprar ahora» quedan en posición absoluta encima del precio de oferta y del texto de stock (se lee «$ 31.50…» y «actualiza…») | No aplica (regresión visual) | Captura `v1-768-pantalla.png` + solapamiento medido | **No** |
+| V4 | En 375 px la franja de promoción corta el texto (necesita 80 px y tiene 34) | No aplica (regresión visual) | Captura `v1-375-pantalla.png` | **No** |
 
 ## Qué detectó la herramienta y qué encontré a mano
 
@@ -62,7 +62,7 @@ Solo van los hallazgos confirmados en la página (regla de la clase).
 
 ## Lector de pantalla: Orca (sesión real, 30/11/2026)
 
-Usé **Orca 48.1**, el lector de pantalla libre de Linux, con **Chrome 156** en una pantalla virtual de la máquina del asistente. No hubo audio: grabé lo que Orca manda a la voz (líneas `SPEECH OUTPUT` de su log de depuración). Orca habla en inglés porque el sistema está en inglés; los nombres de los elementos son los de la página. No es NVDA ni Narrador, pero sí es un lector de pantalla real recorriendo la página con el teclado.
+Usé **Orca 48.1**, el lector de pantalla libre de Linux, con **Chrome 156** en una pantalla virtual de la máquina del asistente. Para la prueba con lector de pantalla usé **Orca (Linux)** como alternativa a **VoiceOver** y **NVDA**. No hubo audio: grabé lo que Orca manda a la voz (líneas `SPEECH OUTPUT` de su log de depuración). Orca habla en inglés porque el sistema está en inglés; los nombres de los elementos son los de la página.
 
 Archivos en [`evidencias/lector-orca/`](evidencias/lector-orca/): `v1-tab.txt` (Tab ×20), `v1-graficos.txt` (tecla G), `v1-botones.txt` (tecla B), `v1-agregar.txt`, `v1-email.txt`, la imagen `orca-recorrido-tab.png`, las capturas `orca-agregar-al-carrito.png` y `orca-email-invalido.png`, y el script `sesion-orca.sh`.
 
