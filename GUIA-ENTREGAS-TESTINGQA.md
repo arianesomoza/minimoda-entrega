@@ -190,3 +190,10 @@ Incluye:
 ```
 
 - [ ] Una vez enviado el mensaje en Telegram, marcar como completado el pendiente de Telegram en [README.md](README.md) y [clase-01/practica.md](clase-01/practica.md).
+
+---
+
+## 7. Cierre, testimonio y test final en Academia QA
+- [x] **Testimonio en GitHub:** [PR #16](https://github.com/Simonethg/testimonios/pull/16) abierto en `Simonethg/testimonios`.
+- [ ] **Encuesta de satisfacción:** completar el formulario del curso si aún falta.
+- [ ] **Test final TestingAI:** 24 preguntas en 40 minutos (pegar allí el link de tu [PR #16](https://github.com/Simonethg/testimonios/pull/16)) y descargar el certificado al aprobar.

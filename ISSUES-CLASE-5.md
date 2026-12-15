@@ -46,7 +46,7 @@ Formato de la guía de la Clase 5: título con lo observado en pantalla, qué af
 
 **Esperado (según changelog y chat):** envío $ 0.
 **Actual:** muestra «Costo de envío: $ 3.500» y total estimado $ 87.500; la orden confirma «Envío a Argentina: $ 3.500» (también observado con $ 44.800, $ 61.600 y $ 111.200). El banner superior dice «Envío gratis desde $80.000».
-**Evidencia:** `clase-05-onboarding/evidencias/` (capturas de checkout con $ 84.000 y $ 111.200).
+**Evidencia:** `clase-05-onboarding/evidencias/checkout-84k.png`, `checkout-84k-confirmado.png` y `checkout-111200.png`.
 
 **Hipótesis:**
 - [x] Puede ser un problema de la app
@@ -71,7 +71,7 @@ Manual §3: «Cupón de descuento (opcional). El de bienvenida es MINIMODA10 (10
 
 **Esperado:** un campo para ingresar `MINIMODA10` que descuente 10 % del subtotal.
 **Actual:** los campos visibles son Nombre, Dirección, Email, País de envío, Número de tarjeta, Vencimiento y CVV. No hay campo de cupón.
-**Evidencia:** captura del checkout con prendas en `clase-05-onboarding/evidencias/`.
+**Evidencia:** `clase-05-onboarding/evidencias/checkout-84k.png` y `checkout-email-con-confirmado.png`.
 
 **Hipótesis:**
 - [x] Puede ser un problema de la app
@@ -96,7 +96,7 @@ README («cuotas sin interés, es el gancho comercial»), criterios HIST-21 («L
 
 **Esperado:** 3 cuotas de $ 10.000, sin interés.
 **Actual:** muestra el texto «Financiá tus compras en cuotas con 10% de interés» y calcula «3 cuotas de $ 11.000 (interés $ 3.000)». Las fichas de productos siguen diciendo «3 cuotas sin interés».
-**Evidencia:** `clase-05-onboarding/evidencias/_creditos.png`
+**Evidencia:** `clase-05-onboarding/evidencias/_creditos.png` y `creditos-30000-3cuotas.png`.
 
 **Hipótesis:**
 - [ ] Puede ser un problema de la app
@@ -121,7 +121,7 @@ Criterios HIST-12 (julio 2026): «La edad mínima para registrarse es 18 años»
 
 **Esperado (según criterios HIST-12):** rechazo por menor de 18 años.
 **Actual:** muestra «¡Registro exitoso!» (con edad `12` sí rechaza con «La edad debe estar entre 13 y 120.»).
-**Evidencia:** capturas en `clase-05-onboarding/evidencias/`.
+**Evidencia:** `clase-05-onboarding/evidencias/registro-pw8-edad17.png` y `registro-pw8-edad12.png`.
 
 **Hipótesis:**
 - [ ] Puede ser un problema de la app

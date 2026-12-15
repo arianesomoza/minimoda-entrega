@@ -36,6 +36,6 @@ Leyenda: `[x]` ya está en el repo · `[ ]` lo tenés que hacer vos con tu cuent
 Los pasos de abajo no se pueden verificar ni ejecutar automáticamente (dependen de la plataforma Academia QA y de acciones manuales en GitHub):
 - [ ] Mensaje final en Telegram: «Hola, comparto mi repo con las tareas de las clases 1 a 9: https://github.com/arianesomoza/minimoda-entrega. En el README está cómo hice cada una.»
 - [ ] Llenar la [encuesta de satisfacción](https://docs.google.com/forms/d/e/1FAIpQLSdODu7Oba2HoCxl2bTrUaIJPFqFQx5eh8UDgX905oXnxts2BQ/viewform).
-- [ ] Abrir tu propio PR con tu testimonio en https://github.com/Simonethg/testimonios.
-- [ ] Hacer el test final en la plataforma (23 preguntas, 80 % para aprobar, 10 intentos) y pegar ahí el link de tu PR del testimonio.
+- [x] Abrir tu propio PR con tu testimonio en https://github.com/Simonethg/testimonios ([PR #16](https://github.com/Simonethg/testimonios/pull/16)).
+- [ ] Hacer el test final en la plataforma (24 preguntas, 40 minutos, 80 % para aprobar, 10 intentos) y pegar ahí el link de tu PR del testimonio ([PR #16](https://github.com/Simonethg/testimonios/pull/16)).
 - [ ] Con «Aprobado», tocar **CERTIFÍCATE** y descargar tu certificado.
