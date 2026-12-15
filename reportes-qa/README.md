@@ -8,7 +8,7 @@ Datos: `resultados-largo.csv` (16 casos × 2 corridas, sin filas de totales) y `
 
 Preguntas de negocio (Parte 0): [preguntas-negocio.md](preguntas-negocio.md).
 
-Los KPI de abajo los calculé con `python3 calcular_kpis.py` (salida en `kpi-calculados.csv`) y los validé contra la pestaña `kpi` de la hoja modelo del kit (`Checkout-MiniModa-reporte-clase9.xlsx`, recalculada con LibreOffice): dan los mismos números. La guía pide validarlos también con un compañero o una compañera: **PENDIENTE**.
+Los KPI de abajo los calculé con `python3 calcular_kpis.py` (salida en `kpi-calculados.csv`) y los validé contra la pestaña `kpi` de la hoja modelo del kit (`Checkout-MiniModa-reporte-clase9.xlsx`, recalculada con LibreOffice): dan lo mismo. La guía pide validarlos también con un compañero o una compañera: **[HACER A MANO]** (ver mensaje listo más abajo).
 
 ## KPI (corrida 2 = corrida actual)
 
@@ -26,3 +26,37 @@ Conclusión y acción: el checkout no está listo para el go. El camino crítico
 ## Informe en Data Studio
 
 Creado el 30/11/2026 con cuenta de Google (armado con asistente de IA): título en inglés, 5 cuadros de evaluación (tasa de pase, cobertura y aprobación del camino crítico, defectos abiertos, inestabilidad), gráfico de defectos abiertos por severidad, tabla de la corrida con control de `corrida` y la conclusión de arriba. Datos en una hoja de Google Sheets con los tres CSV.
+
+## Entrega
+
+- **Qué pedía la consigna:** definir preguntas de negocio, calcular 4 KPI de la corrida del checkout, armar un informe en Data Studio compartido como lector, guardar `mi-reporte.pdf` en `reportes-qa/` y validar los números con un compañero.
+- **Qué entrego:**
+  - `[x]` `preguntas-negocio.md`, `calcular_kpis.py`, `kpi-calculados.csv`, `resultados-largo.csv`, `defectos.csv`.
+  - `[x]` Informe en Data Studio con acceso público de lector (verificado sin sesión), `mi-reporte.pdf` y `captura-informe.png`.
+  - `[ ]` **[HACER A MANO]** Validar los 4 KPI con un compañero/a del grupo de Telegram y anotar su nombre en este `README.md`.
+- **Links:**
+  - Carpeta en GitHub: https://github.com/arianesomoza/minimoda-entrega/tree/main/reportes-qa
+  - Informe Data Studio (lector): https://datastudio.google.com/reporting/dc8959cc-8a3f-4ef1-8c2f-5b2420379486/page/TlJ0C
+  - PDF en GitHub: https://github.com/arianesomoza/minimoda-entrega/blob/main/reportes-qa/mi-reporte.pdf
+
+### Mensaje listo para mandarle a un compañero/a (validación de KPI)
+```text
+Hola! ¿Podés ayudarme a validar los 4 KPI de mi reporte de la Clase 9? Te paso mis números (corrida 2) y el informe para que revises si te dan igual:
+
+1. Tasa de pase (corrida 2): pasados / ejecutados = 13/16 → 81,25 %
+2. Camino crítico: cobertura 6/6 (100 %) · aprobación 4/6 (66,7 %) (fallan CC-02 y CC-05)
+3. Defectos abiertos por severidad (excluyendo DEF-06 cerrado): 5 abiertos (2 altas DEF-01/DEF-02, 2 medias, 1 baja)
+4. Inestabilidad: casos que cambiaron entre corrida 1 y 2 / ejecutados en ambas = 2/16 → 12,5 % (OT-10 y OT-16)
+
+Link del informe (lector): https://datastudio.google.com/reporting/dc8959cc-8a3f-4ef1-8c2f-5b2420379486/page/TlJ0C
+Si querés, pasame los tuyos y también te los valido!
+```
+
+### Texto listo para pegar en Telegram
+```text
+Hola! Comparto mi entrega de la Clase 9 (reporte de métricas y KPIs de QA):
+Carpeta: https://github.com/arianesomoza/minimoda-entrega/tree/main/reportes-qa
+Informe Data Studio (lector): https://datastudio.google.com/reporting/dc8959cc-8a3f-4ef1-8c2f-5b2420379486/page/TlJ0C
+
+Incluye preguntas-negocio.md, calcular_kpis.py, kpi-calculados.csv y mi-reporte.pdf (conclusión: no listo para el go por DEF-01 y DEF-02).
+```
