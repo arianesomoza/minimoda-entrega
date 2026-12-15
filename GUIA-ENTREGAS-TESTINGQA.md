@@ -18,11 +18,13 @@ Esta guía reúne el estado real de tu repositorio `minimoda-entrega` frente a l
 | 2 | MCP y optimización de tareas | [clase-2-mcp/](clase-2-mcp/) | 🟡 Sustituto | `[x]` Servidor `mcp-casos-de-prueba/server.mjs`, `casos/` (`MM-C2-01`..`05` + generado), `CAPACIDADES.md`, Playwright MCP y `evidencia/06-cli-mcp.png`.<br>`[ ]` Captura de `/mcp` con tu sesión en `clase-2-mcp/evidencia/08-mcp-mi-cli.png`. |
 | 3 | Seguridad de agentes de IA | [auditoria-agente-minimoda/](auditoria-agente-minimoda/) | ✅ Completo | `[x]` Repo público creado en https://github.com/arianesomoza/auditoria-agente-minimoda y copia en `main` (`README.md`, `ataques.md`, `casos-de-prueba.md`, `prompt-asistente.txt`, `hallazgos/H01`..`H06`, `evidencias/reto1`..`reto6.png`). |
 | 4 | Checkout automatizado con Playwright | [clase-04/](clase-04/) | 🟡 Sustituto | `[x]` `tests/pago.spec.ts` (3 passed), `casos/pago.md`, `AGENTS.md`, `tests/AGENTS.md`, `.cursor/`, `.claude/`, `scripts/`, `docs/evaluacion-playwright-mcp.md`, `evidencias/cli/` y PR [#8](https://github.com/arianesomoza/minimoda-entrega/pull/8) (`clase-04-checkout`).<br>`[ ]` Capturas con sesión propia (Paso 2 permisos, Paso 3 config usuario, Paso 5 `deny` en vivo). |
-| 5 | Onboarding: kit vs. app | [clase-05-onboarding/](clase-05-onboarding/) | 🟡 Faltan issues propios | `[x]` `mapa-afirmaciones.md` (49/46), `tabla-info-vs-app.md` (15 filas), `preguntas-abiertas.md`, `casos-qase.md`, `issues-candidatos.md`, 21 capturas + Qase (`MM-4`..`MM-6`, Run 1).<br>`[ ]` Abrir tus 5 issues propios en `Simonethg/minimoda-test` (textos listos en [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md)). |
+| 5 | Onboarding: kit vs. app | [clase-05-onboarding/](clase-05-onboarding/) | ✅ Completo | `[x]` `mapa-afirmaciones.md` (49/46), `tabla-info-vs-app.md` (15 filas), `preguntas-abiertas.md`, `casos-qase.md`, `issues-candidatos.md`, 21 capturas + Qase (`MM-4`..`MM-6`, Run 1) + issues [#25](https://github.com/Simonethg/minimoda-test/issues/25) a [#29](https://github.com/Simonethg/minimoda-test/issues/29) en `Simonethg/minimoda-test`. |
 | 6 | API y carga (Bruno + k6) | [clase-06/](clase-06/) | ✅ Completo | `[x]` `informe-api-y-carga.md`, `coleccion/` (Bruno, 12/21 OK), `k6/carga.js` y `k6/resultados/`, issues [#1](https://github.com/arianesomoza/minimoda-entrega/issues/1)–[#3](https://github.com/arianesomoza/minimoda-entrega/issues/3) y PR [#4](https://github.com/arianesomoza/minimoda-entrega/pull/4) abierto sin mergear (`clase-06-api`).<br>`[ ]` *(Opcional)* Cargar 3 casos en Qase («API MiniModa»). |
 | 7 | Accesibilidad y testing visual | [clase-07-accesibilidad/](clase-07-accesibilidad/) | ✅ Completo | `[x]` `README.md` (16 acc + 4 visuales), `evidencias/` (`lighthouse/`, `axe/`, `arbol-accesibilidad/`, 20 `capturas/`, `lector-orca/` con Orca 48.1), `scripts/`, issues [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5)–[#7](https://github.com/arianesomoza/minimoda-entrega/issues/7).<br>`[ ]` *(Opcional)* Probar con Narrador o NVDA en Windows. |
 | 8 | SQL para QA | [clase-08-sql/](clase-08-sql/) | ✅ Completo | `[x]` `README.md`, `consultas.sql`, `resultados.md`, `correr_consultas.py`, `minimoda.sql`, `defecto-qase.md`, Qase `D-1` y `D-2` + capturas `clase8-defecto.png` y `clase8-defecto-2.png`. |
 | 9 | Reporte de métricas | [reportes-qa/](reportes-qa/) | 🟡 Falta validación par | `[x]` `README.md`, `preguntas-negocio.md`, `calcular_kpis.py`, `kpi-calculados.csv`, CSV del kit, `mi-reporte.pdf`, `captura-informe.png`, Data Studio público.<br>`[ ]` Validar los números de los 4 KPI con un compañero/a. |
+| 10 | Testing de sistemas con IA (Evals) | [clase-10-evals/](clase-10-evals/) | ✅ Completo | `[x]` `casos-eval.json` (10 casos), `run_evals.cjs` contra oráculo en vivo de MiniModa, `resultados-evals.json` (`7/10` pass, 2 alucinaciones, 1 fuga). |
+| 11 | Empleabilidad en tiempos de IA | [clase-11-empleabilidad/](clase-11-empleabilidad/) | 🟡 Faltan datos propios | `[x]` `cv-plantilla.md`, `video-pitch-guion.md`, `checklist-marca-personal.md`.<br>`[ ]` Completar las etiquetas `[COMPLETAR]` con tus datos reales. |
 
 ---
 
@@ -70,13 +72,13 @@ La guía oficial (`clase-01/README.md` en `upstream/main`) pide hacer **Fork** d
 
 > **Importante:** Según `upstream/main`, **ninguna guía de Clase 6 ni Clase 7 pide abrir issues en `Simonethg/minimoda-test`**: ambas piden abrirlos **en tu propio repo de GitHub**. Los únicos issues en el repo de la profe corresponden a la **Clase 5** y están listos para abrir con tu cuenta.
 
-### A. Clase 5 — Issues en `Simonethg/minimoda-test` (PENDIENTE)
-Los textos listos para abrir con tu cuenta `arianesomoza` en `https://github.com/Simonethg/minimoda-test/issues/new` están en [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md):
-- [ ] Issue 1: *La compra se confirma con el carrito vacío en /checkout*
-- [ ] Issue 2: *El envío no es gratis en Argentina ni con $84.000 en /checkout (el banner dice desde $80.000)*
-- [ ] Issue 3: *No hay campo de cupón en /checkout (MINIMODA10 según manual y changelog 0.9.1)*
-- [ ] Issue 4: */creditos dice «10% de interés» y el resto del sitio y el kit dicen «sin interés»*
-- [ ] Issue 5: */registro acepta edad 17; los criterios HIST-12 dicen mínimo 18*
+### A. Clase 5 — Issues en `Simonethg/minimoda-test` (HECHO)
+Creados con la cuenta `arianesomoza` (documentados en [clase-05-onboarding/issues-candidatos.md](clase-05-onboarding/issues-candidatos.md) e [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md)):
+- [x] [#25](https://github.com/Simonethg/minimoda-test/issues/25): *La compra se confirma con el carrito vacío en /checkout*
+- [x] [#26](https://github.com/Simonethg/minimoda-test/issues/26): *El envío no es gratis en Argentina ni con $84.000 en /checkout (el banner dice desde $80.000)*
+- [x] [#27](https://github.com/Simonethg/minimoda-test/issues/27): *No hay campo de cupón en /checkout (MINIMODA10 según manual y changelog 0.9.1)*
+- [x] [#28](https://github.com/Simonethg/minimoda-test/issues/28): */creditos dice «10% de interés» y el resto del sitio y el kit dicen «sin interés»*
+- [x] [#29](https://github.com/Simonethg/minimoda-test/issues/29): */registro acepta edad 17; los criterios HIST-12 dicen mínimo 18*
 
 ### B. Clase 6 — Issues en `arianesomoza/minimoda-entrega` (HECHO)
 - [x] Etiquetas `api` y `performance` creadas.

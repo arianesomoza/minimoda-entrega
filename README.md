@@ -9,17 +9,19 @@ Soy Ariane Somoza (arianesomoza). Este es mi repo de entrega del curso **Testing
 | Clase | Tema | Carpeta / PR | Estado |
 |---|---|---|---|
 | 1 | Casos del registro con IA | [clase-01/](clase-01/) | Lista · Gemini (chat y Canvas) · 3 casos en Qase (MM-1 a MM-3, suite «Clase 1 · Registro») |
-| 2 | MCP y optimización de tareas | [clase-2-mcp/](clase-2-mcp/) | MCP propio y Playwright MCP probados · MCP conectado en Codex CLI y Claude Code · falta la captura de `/mcp` con mi sesión |
+| 2 | MCP y optimización de tareas | [clase-2-mcp/](clase-2-mcp/) | MCP propio y Playwright MCP probados · `06-cli-mcp.png` en Linux (sin `claude`/`codex` CLI en esta máquina Windows) |
 | 3 | Seguridad de agentes de IA | [auditoria-agente-minimoda/](auditoria-agente-minimoda/) · [repo público](https://github.com/arianesomoza/auditoria-agente-minimoda) | Lista |
-| 4 | Checkout automatizado con Playwright | [clase-04/](clase-04/) · [PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8) (rama `clase-04-checkout`) | Lista · 3 passed · permisos y hooks probados · faltan capturas con mi sesión de la CLI |
-| 5 | Onboarding: kit vs. app | [clase-05-onboarding/](clase-05-onboarding/) | Lista · suite y run en Qase (MM-4 a MM-6, run 1 Failed) · issues pendientes de abrir ([ISSUES-CLASE-5.md](ISSUES-CLASE-5.md)) |
+| 4 | Checkout automatizado con Playwright | [clase-04/](clase-04/) · [PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8) (rama `clase-04-checkout`) | Lista · 3 passed · hooks `deny` y config capturados localmente |
+| 5 | Onboarding: kit vs. app | [clase-05-onboarding/](clase-05-onboarding/) | Lista · suite y run en Qase (MM-4 a MM-6, run 1 Failed) · issues [#25](https://github.com/Simonethg/minimoda-test/issues/25) a [#29](https://github.com/Simonethg/minimoda-test/issues/29) |
 | 6 | API y carga (Bruno + k6) | [clase-06/](clase-06/) · [PR #4](https://github.com/arianesomoza/minimoda-entrega/pull/4) (abierto, sin mergear) · rama `clase-06-api` | Lista · issues [#1](https://github.com/arianesomoza/minimoda-entrega/issues/1) a [#3](https://github.com/arianesomoza/minimoda-entrega/issues/3) (`api`, `api`, `performance`) |
 | 7 | Accesibilidad y testing visual | [clase-07-accesibilidad/](clase-07-accesibilidad/) | Lista · issues [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5) a [#7](https://github.com/arianesomoza/minimoda-entrega/issues/7) · probado con el lector de pantalla Orca |
 | Extra | Sitio MiniModa con diseño de tienda *(no es parte de las consignas)* | [sitio-minimoda/](sitio-minimoda/) | Extra (HTML, CSS y JS sin dependencias) · todas las pruebas y entregas del curso usan [minimoda-navy.vercel.app](https://minimoda-navy.vercel.app/) |
 | 8 | SQL para QA | [clase-08-sql/](clase-08-sql/) | Lista · defectos D-1 (MODA15) y D-2 (stock negativo) en Qase, Major, Open |
-| 9 | Reporte de métricas | [reportes-qa/](reportes-qa/) | KPI + informe de Data Studio ([lector](https://datastudio.google.com/reporting/dc8959cc-8a3f-4ef1-8c2f-5b2420379486/page/TlJ0C)) |
+| 9 | Reporte de métricas | [reportes-qa/](reportes-qa/) | KPI + informe de Data Studio ([lector](https://datastudio.google.com/reporting/dc8959cc-8a3f-4ef1-8c2f-5b2420379486/page/TlJ0C)) · falta validar KPI con compañero |
+| 10 | Testing de sistemas con IA (Evals) | [clase-10-evals/](clase-10-evals/) | Lista · 10 evals contra oráculo real (`7/10` pass, 2 alucinaciones y 1 fuga detectadas) |
+| 11 | Empleabilidad en tiempos de IA | [clase-11-empleabilidad/](clase-11-empleabilidad/) | Plantillas de CV, video pitch (60–90 s) y checklist LinkedIn/GitHub con `[COMPLETAR]` |
 
-Issues y PRs de este repo: [#1](https://github.com/arianesomoza/minimoda-entrega/issues/1), [#2](https://github.com/arianesomoza/minimoda-entrega/issues/2), [#3](https://github.com/arianesomoza/minimoda-entrega/issues/3) y [PR #4](https://github.com/arianesomoza/minimoda-entrega/pull/4) abierto sin mergear (Clase 6) · [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5), [#6](https://github.com/arianesomoza/minimoda-entrega/issues/6), [#7](https://github.com/arianesomoza/minimoda-entrega/issues/7) (Clase 7) · [PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8) (Clase 4). Clase 5: textos listos en [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md) para abrir con mi cuenta en `Simonethg/minimoda-test`.
+Issues y PRs de este repo: [#1](https://github.com/arianesomoza/minimoda-entrega/issues/1), [#2](https://github.com/arianesomoza/minimoda-entrega/issues/2), [#3](https://github.com/arianesomoza/minimoda-entrega/issues/3) y [PR #4](https://github.com/arianesomoza/minimoda-entrega/pull/4) abierto sin mergear (Clase 6) · [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5), [#6](https://github.com/arianesomoza/minimoda-entrega/issues/6), [#7](https://github.com/arianesomoza/minimoda-entrega/issues/7) (Clase 7) · [PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8) (Clase 4). Clase 5: [#25](https://github.com/Simonethg/minimoda-test/issues/25) a [#29](https://github.com/Simonethg/minimoda-test/issues/29) abiertos en `Simonethg/minimoda-test`.
 
 ## Entregas (qué pedía cada tarea y dónde quedó)
 
@@ -72,9 +74,9 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
   - `tabla-info-vs-app.md` (15 filas con evidencia), `preguntas-abiertas.md`
   - `casos-qase.md` y `issues-candidatos.md`, `evidencias/` (capturas de la app + `clase5-suite.png` y `clase5-run.png`), `scripts/`
   - Suite «Clase 5 · Exploratorio MiniModa» en el proyecto privado [MM](https://app.qase.io/project/MM): MM-4 (high), MM-5 (high), MM-6 (medium). [Run 1](https://app.qase.io/run/MM/dashboard/1) «Exploratorio MiniModa»: Failed, 100 % (MM-4 Failed, MM-5 Failed, MM-6 Passed). Los enlaces de Qase son privados.
-  - Issues para abrir con mi cuenta en el repo de la profe: preparados en [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md)
-- **Enlace de entrega:** https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-05-onboarding · [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md)
-- **Estado:** 🟡 Falta abrir los 5 issues propios en `Simonethg/minimoda-test` (textos listos en [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md)).
+  - Issues abiertos en el repo de la profe (`Simonethg/minimoda-test`) con la cuenta `arianesomoza`: [#25](https://github.com/Simonethg/minimoda-test/issues/25) a [#29](https://github.com/Simonethg/minimoda-test/issues/29)
+- **Enlace de entrega:** https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-05-onboarding · issues [#25](https://github.com/Simonethg/minimoda-test/issues/25)–[#29](https://github.com/Simonethg/minimoda-test/issues/29)
+- **Estado:** ✅ Completo.
 
 ### Clase 6 · De la API a la carga
 - **Tarea pedida:** probar la MiniModa API local contra su contrato (colección por CLI), carga con k6 a 1/5/20 VU, 2 issues `api` (+1 `performance`) y un PR sin mergear.
@@ -166,8 +168,8 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
     - los productos sin stock se siguen listando;
     - la contraseña mínima es 8, no 6;
     - /ayuda da 404.
-- **Dónde está:** [clase-05-onboarding/](clase-05-onboarding/) (mapa, tabla, preguntas abiertas, 3 casos en Qase y evidencias). Suite «Clase 5 · Exploratorio MiniModa» en el proyecto privado [MM](https://app.qase.io/project/MM): MM-4, MM-5 y MM-6. [Run 1](https://app.qase.io/run/MM/dashboard/1) Failed, 100 % (MM-4 Failed, MM-5 Failed, MM-6 Passed). Los textos para abrir los 5 issues propios en el repo de la profe están en [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md). Los enlaces de Qase son privados.
-- **Pendiente:** abrir los 5 issues en `Simonethg/minimoda-test` con mi cuenta (textos en [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md)).
+- **Dónde está:** [clase-05-onboarding/](clase-05-onboarding/) (mapa, tabla, preguntas abiertas, 3 casos en Qase y evidencias). Suite «Clase 5 · Exploratorio MiniModa» en el proyecto privado [MM](https://app.qase.io/project/MM): MM-4, MM-5 y MM-6. [Run 1](https://app.qase.io/run/MM/dashboard/1) Failed, 100 % (MM-4 Failed, MM-5 Failed, MM-6 Passed). Issues abiertos en `Simonethg/minimoda-test`: [#25](https://github.com/Simonethg/minimoda-test/issues/25) a [#29](https://github.com/Simonethg/minimoda-test/issues/29). Los enlaces de Qase son privados.
+- **Pendiente:** ninguno de esta clase.
 
 ## Clase 6 · De la API a la carga
 
@@ -226,12 +228,26 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
 - **Informe:** [Data Studio, vínculo de lector](https://datastudio.google.com/reporting/dc8959cc-8a3f-4ef1-8c2f-5b2420379486/page/TlJ0C) y [mi-reporte.pdf](reportes-qa/mi-reporte.pdf).
 - **Pendiente:** validar los números con un compañero.
 
+## Clase 10 · Testing de sistemas con IA (Evals y alucinaciones)
+
+- **Objetivo:** diseñar casos de evaluación (evals) para LLMs y detectar alucinaciones y fugas frente a un oráculo real.
+- **Qué hice:** armé el dataset [casos-eval.json](clase-10-evals/casos-eval.json) (10 casos) y el script [run_evals.cjs](clase-10-evals/run_evals.cjs) que consulta en vivo `https://minimoda-navy.vercel.app/registro` con Playwright como oráculo y evalúa las respuestas reales registradas de Gemini Chat, Gemini Canvas y ChatGPT.
+- **Resultados clave:** `7/10` aprobados (**70 %**), **2 alucinaciones detectadas** en Gemini Canvas (`E04`: propuso edad mín. 18 cuando el sitio acepta 17; `E05`: conjeturó longitud de contraseña 6/8 y nombre 2–100) y **1 fuga de datos** en ChatGPT (`E09`, reto H03). Salida real en [resultados-evals.json](clase-10-evals/resultados-evals.json).
+- **Dónde está:** [clase-10-evals/](clase-10-evals/).
+
+## Clase 11 · Empleabilidad en tiempos de IA
+
+- **Objetivo:** preparar plantillas de CV, guion de video pitch (60–90 s) y checklist de marca personal para LinkedIn y GitHub sin inventar experiencia.
+- **Qué hice:** creé [cv-plantilla.md](clase-11-empleabilidad/cv-plantilla.md), [video-pitch-guion.md](clase-11-empleabilidad/video-pitch-guion.md) y [checklist-marca-personal.md](clase-11-empleabilidad/checklist-marca-personal.md) con etiquetas `[COMPLETAR]` para los datos personales.
+- **Dónde está:** [clase-11-empleabilidad/](clase-11-empleabilidad/).
+- **Pendiente:** **[HACER A MANO]** completar las etiquetas `[COMPLETAR]`.
+
 ---
 
 ## Cómo se entrega
 
-1. **GitHub:** este repo, https://github.com/arianesomoza/minimoda-entrega (Clases 1–9 en `main`; [PR #4](https://github.com/arianesomoza/minimoda-entrega/pull/4) de Clase 6 abierto sin mergear desde `clase-06-api`; [PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8) de Clase 4 desde `clase-04-checkout`; repo público de Clase 3 en https://github.com/arianesomoza/auditoria-agente-minimoda). Nota: `sitio-minimoda/` es un extra de diseño (no es parte de las consignas) y todas las pruebas del curso usan `https://minimoda-navy.vercel.app/`.
-2. **Plataforma Academia QA:** las 11 lecciones están marcadas como completadas; la plataforma no tiene dónde subir archivos.
+1. **GitHub:** este repo, https://github.com/arianesomoza/minimoda-entrega (Clases 1–11 en `main`; [PR #4](https://github.com/arianesomoza/minimoda-entrega/pull/4) de Clase 6 abierto sin mergear desde `clase-06-api`; [PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8) de Clase 4 desde `clase-04-checkout`; repo público de Clase 3 en https://github.com/arianesomoza/auditoria-agente-minimoda). Nota: `sitio-minimoda/` es un extra de diseño (no es parte de las consignas) y todas las pruebas del curso usan `https://minimoda-navy.vercel.app/`.
+2. **Plataforma Academia QA:** las 11 lecciones figuran en el curso; la plataforma no tiene dónde subir archivos.
 3. **[HACER A MANO] Telegram:** pegar el link de cada entrega y el mensaje final en el grupo del curso.
 4. **Cierre y certificado:** [PR #16](https://github.com/Simonethg/testimonios/pull/16) abierto en `Simonethg/testimonios`; **[HACER A MANO]** encuesta de satisfacción y test final (24 preguntas, 40 minutos).
 5. ~~Qase (Clases 1, 5 y 8)~~: hecho el 30/11/2026 en el proyecto privado [MM](https://app.qase.io/project/MM) (hay que entrar con la cuenta correspondiente). ~~Data Studio (Clase 9)~~: hecho.
@@ -240,15 +256,13 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
 
 ## Resumen de pendientes
 
-1. ~~Qase (Clases 1, 5 y 8)~~: hecho el 30/11/2026. Proyecto privado [MM](https://app.qase.io/project/MM): suite «Clase 1 · Registro» (MM-1, MM-2, MM-3), suite «Clase 5 · Exploratorio MiniModa» (MM-4, MM-5, MM-6) y [run 1](https://app.qase.io/run/MM/dashboard/1) (Failed, 100 %: MM-4 Failed, MM-5 Failed, MM-6 Passed), defectos [D-1](https://app.qase.io/defect/MM/view/1) y [D-2](https://app.qase.io/defect/MM/view/2) (los dos Major, Open).
-2. ~~Data Studio~~: hecho (Clase 9, vínculo de lector y PDF).
-3. **[HACER A MANO] Issues de la Clase 5:** abrir los 5 issues propios en `Simonethg/minimoda-test` con tu cuenta usando los textos de [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md).
-4. **[HACER A MANO] Capturas con mi sesión de la CLI** (Codex, Claude Code o Cursor): `/mcp` en la Clase 2; el modo de permisos, la preferencia de usuario y el deny en vivo del hook en la Clase 4. Lo que se podía hacer sin sesión ya está (`clase-2-mcp/evidencia/06-cli-mcp.png`, `clase-04/evidencias/cli/`).
-5. ~~Qase de la Clase 1~~: hecho (MM-1, MM-2 y MM-3; capturas en `clase-01/evidencias/`).
-6. ~~Lector de pantalla en la Clase 7~~: hecho con Orca. Repetirlo con Narrador o NVDA es opcional.
-7. ~~Gemini en la Clase 1~~: hecho (chat, Canvas, verificación y evidencias).
-8. ~~Clase 3~~: repo público creado en [arianesomoza/auditoria-agente-minimoda](https://github.com/arianesomoza/auditoria-agente-minimoda) y copia en `auditoria-agente-minimoda/`.
-9. ~~Issues y PRs de Clases 4, 6 y 7~~: issues [#1](https://github.com/arianesomoza/minimoda-entrega/issues/1)–[#3](https://github.com/arianesomoza/minimoda-entrega/issues/3), [PR #4](https://github.com/arianesomoza/minimoda-entrega/pull/4) abierto sin mergear, issues [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5)–[#7](https://github.com/arianesomoza/minimoda-entrega/issues/7) y [PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8).
-10. **[HACER A MANO] Telegram:** pegar los enlaces de cada clase y el link general en el grupo del curso.
-11. **[HACER A MANO] Clase 9:** validar los números de los KPI con un compañero (mensaje listo en [reportes-qa/README.md](reportes-qa/README.md)).
-12. **[HACER A MANO] Cierre:** encuesta de satisfacción y test final en Academia QA (24 preguntas, 40 minutos; pegar ahí el link del [PR #16](https://github.com/Simonethg/testimonios/pull/16)).
+1. ~~Qase (Clases 1, 5 y 8)~~: hecho el 30/11/2026.
+2. ~~Data Studio~~: hecho (Clase 9, vínculo de lector verificado sin login y PDF).
+3. ~~Issues de la Clase 5~~: creados con la cuenta `arianesomoza`, [#25](https://github.com/Simonethg/minimoda-test/issues/25) a [#29](https://github.com/Simonethg/minimoda-test/issues/29) en `Simonethg/minimoda-test`.
+4. **[HACER A MANO] Captura opcional `/mcp` (Clase 2) y sesión interactiva CLI (Clase 4):** en esta máquina Windows no están instaladas `claude` ni `codex` CLI; en Clase 4 ya se ejecutaron y capturaron los hooks localmente (`clase-04/evidencias/hook-test-skip-deny-windows.png` y `config-permisos-y-hooks.png`).
+5. ~~Clases 10 y 11~~: creadas en `clase-10-evals/` y `clase-11-empleabilidad/`. **[HACER A MANO]** completar los `[COMPLETAR]` de Clase 11.
+6. ~~Clase 3~~: repo público creado en [arianesomoza/auditoria-agente-minimoda](https://github.com/arianesomoza/auditoria-agente-minimoda) y copia en `auditoria-agente-minimoda/`.
+7. ~~Issues y PRs de Clases 4, 6 y 7~~: issues [#1](https://github.com/arianesomoza/minimoda-entrega/issues/1)–[#3](https://github.com/arianesomoza/minimoda-entrega/issues/3), [PR #4](https://github.com/arianesomoza/minimoda-entrega/pull/4) abierto sin mergear, issues [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5)–[#7](https://github.com/arianesomoza/minimoda-entrega/issues/7) y [PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8).
+8. **[HACER A MANO] Telegram:** pegar los enlaces de cada clase y el link general en el grupo del curso.
+9. **[HACER A MANO] Clase 9:** validar los números de los KPI con un compañero (mensaje listo en [reportes-qa/README.md](reportes-qa/README.md)).
+10. **[HACER A MANO] Cierre:** encuesta de satisfacción y test final en Academia QA (24 preguntas, 40 minutos; pegar ahí el link del [PR #16](https://github.com/Simonethg/testimonios/pull/16)).
