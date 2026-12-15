@@ -87,3 +87,24 @@ Además, Orca anuncia los talles como «2 toggle button not pressed», …, «6 
 | [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5) El foco no se ve y el banner de cookies lo tapa | accesibilidad | #8 y #9 |
 | [#6](https://github.com/arianesomoza/minimoda-entrega/issues/6) «Comprar ahora» no se puede usar con teclado | accesibilidad | #10 |
 | [#7](https://github.com/arianesomoza/minimoda-entrega/issues/7) v2: «Agregar al carrito» desaparece en 375 px | visual | V1 |
+
+## Entrega
+
+- **Qué pedía la consigna:** auditar la ficha de producto (v1 y v2) con Lighthouse, solo teclado, lector de pantalla, vistas 375 px / zoom 200 %, armar la tabla de hallazgos con «¿Lo detectó Lighthouse?» y abrir 3 issues (2 `accesibilidad` y 1 `visual`).
+- **Qué entrego:**
+  - `[x]` Tabla completa en este `README.md` (16 hallazgos de accesibilidad + 4 visuales con columna `Criterio WCAG 2.2` y `¿Lo detectó Lighthouse?`).
+  - `[x]` Reportes de Lighthouse, axe, árbol de accesibilidad, sesión real con Orca (Linux, alternativa a VoiceOver y NVDA) y 20 capturas en `evidencias/` (incluida `capturas/teclado-email-tapado.png` resaltando «Tu email»).
+  - `[x]` Issues abiertos: [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5) (`accesibilidad`), [#6](https://github.com/arianesomoza/minimoda-entrega/issues/6) (`accesibilidad`) y [#7](https://github.com/arianesomoza/minimoda-entrega/issues/7) (`visual`).
+  - `[ ]` **[HACER A MANO]** Pegar el enlace de esta entrega en el grupo de Telegram del curso.
+- **Links:**
+  - Carpeta en GitHub: https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-07-accesibilidad
+  - Issues: [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5), [#6](https://github.com/arianesomoza/minimoda-entrega/issues/6), [#7](https://github.com/arianesomoza/minimoda-entrega/issues/7)
+
+### Texto listo para pegar en Telegram
+```text
+Hola! Comparto mi entrega de la Clase 7 (accesibilidad y testing visual en MiniModa):
+https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-07-accesibilidad
+Issues: #5, #6 (accesibilidad) y #7 (visual).
+
+Incluye auditoría con Lighthouse, axe, teclado, lector de pantalla Orca, comparativa v1 vs v2 en 375/768/1280 px + zoom 200 % y tabla de hallazgos.
+```
