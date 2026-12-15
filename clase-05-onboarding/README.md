@@ -10,7 +10,7 @@ La guía pide `clase-05/…`; acá está en `clase-05-onboarding/` con los mismo
 | Tabla info vs. app | [tabla-info-vs-app.md](tabla-info-vs-app.md) | Listo (15 filas, cada una probada en la app) |
 | Preguntas abiertas | [preguntas-abiertas.md](preguntas-abiertas.md) | Listo |
 | 3 casos en Qase + run | [casos-qase.md](casos-qase.md) | Cargados en el proyecto privado [MM](https://app.qase.io/project/MM): MM-4, MM-5 y MM-6. [Run 1](https://app.qase.io/run/MM/dashboard/1) Failed (MM-4 Failed, MM-5 Failed, MM-6 Passed, 100 %). Capturas: `evidencias/clase5-suite.png`, `evidencias/clase5-run.png`. Los enlaces de Qase son privados. |
-| Issues para `Simonethg/minimoda-test` | [issues-candidatos.md](issues-candidatos.md) · [../ISSUES-CLASE-5.md](../ISSUES-CLASE-5.md) | Pendientes de abrir con mi cuenta (`arianesomoza`) |
+| Issues en `Simonethg/minimoda-test` | [issues-candidatos.md](issues-candidatos.md) | Abiertos: [#25](https://github.com/Simonethg/minimoda-test/issues/25), [#26](https://github.com/Simonethg/minimoda-test/issues/26), [#27](https://github.com/Simonethg/minimoda-test/issues/27), [#28](https://github.com/Simonethg/minimoda-test/issues/28), [#29](https://github.com/Simonethg/minimoda-test/issues/29) |
 
 Evidencias: `evidencias/` (capturas reales de la app y de Qase: `clase5-suite.png`, `clase5-run.png`). Scripts de Playwright usados: `scripts/`.
 
@@ -30,16 +30,17 @@ Evidencias: `evidencias/` (capturas reales de la app y de Qase: `clase5-suite.pn
   - `[x]` `mapa-afirmaciones.md` (49 afirmaciones, 46 comparadas), `tabla-info-vs-app.md` (15 filas con evidencia) y `preguntas-abiertas.md`.
   - `[x]` Suite «Clase 5 · Exploratorio MiniModa» en Qase (`MM-4`, `MM-5`, `MM-6`) y Run 1 (`Failed`, 100 %) con capturas `evidencias/clase5-suite.png` y `evidencias/clase5-run.png`.
   - `[x]` 21 capturas de la app y scripts en `scripts/`.
-  - `[ ]` **[HACER A MANO]** Abrir los 5 issues propios con tu cuenta `arianesomoza` en https://github.com/Simonethg/minimoda-test/issues/new usando los textos preparados en [`../ISSUES-CLASE-5.md`](../ISSUES-CLASE-5.md) (y luego actualizar [`issues-candidatos.md`](issues-candidatos.md) con los números reales).
+  - `[x]` 5 issues abiertos en el repositorio de la profe (`Simonethg/minimoda-test`) con la cuenta `arianesomoza`: [#25](https://github.com/Simonethg/minimoda-test/issues/25) a [#29](https://github.com/Simonethg/minimoda-test/issues/29).
 - **Links:**
   - Carpeta en GitHub: https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-05-onboarding
-  - Borradores de issues listos: https://github.com/arianesomoza/minimoda-entrega/blob/main/ISSUES-CLASE-5.md
+  - Issues abiertos en `Simonethg/minimoda-test`: [#25](https://github.com/Simonethg/minimoda-test/issues/25), [#26](https://github.com/Simonethg/minimoda-test/issues/26), [#27](https://github.com/Simonethg/minimoda-test/issues/27), [#28](https://github.com/Simonethg/minimoda-test/issues/28), [#29](https://github.com/Simonethg/minimoda-test/issues/29)
   - Qase (proyecto privado `MM`, requiere sesión): https://app.qase.io/project/MM · Run 1: https://app.qase.io/run/MM/dashboard/1
 
 ### Texto listo para pegar en Telegram
 ```text
 Hola! Comparto mi entrega de la Clase 5 (onboarding: kit de bienvenida vs. MiniModa):
 https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-05-onboarding
+Issues en Simonethg/minimoda-test: #25, #26, #27, #28 y #29.
 
-Incluye mapa-afirmaciones.md, tabla-info-vs-app.md, preguntas-abiertas.md, evidencias reales y la suite en Qase (MM-4 a MM-6, Run 1). Issues en Simonethg/minimoda-test: [pegar números #... una vez abiertos].
+Incluye mapa-afirmaciones.md, tabla-info-vs-app.md, preguntas-abiertas.md, evidencias reales y la suite en Qase (MM-4 a MM-6, Run 1).
 ```

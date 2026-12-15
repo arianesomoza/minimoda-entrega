@@ -1,20 +1,20 @@
-# Issues candidatos para `Simonethg/minimoda-test`
+# Issues abiertos en `Simonethg/minimoda-test`
 
-Textos preparados con el formato de la guía de la Clase 5 (título: qué se observó en la pantalla; hipótesis sin cerrar el problema), listos para abrir con la cuenta `arianesomoza` (también resumidos en [../ISSUES-CLASE-5.md](../ISSUES-CLASE-5.md)). Evidencias: capturas reales en [`evidencias/`](evidencias/).
+Abiertos con la cuenta `arianesomoza` usando el formato de la guía de la Clase 5 (título: qué se observó en la pantalla; hipótesis sin cerrar el problema). Evidencias: capturas reales en [`evidencias/`](evidencias/).
 
-| # | Título | Estado |
+| # | Título | Issue |
 |---|---|---|
-| 1 | La compra se confirma con el carrito vacío en /checkout | Pendiente de abrir |
-| 2 | El envío no es gratis en Argentina ni con $84.000 en /checkout | Pendiente de abrir |
-| 3 | No hay campo de cupón en /checkout (MINIMODA10) | Pendiente de abrir |
-| 4 | /creditos dice «10% de interés» (el kit dice «sin interés») | Pendiente de abrir |
-| 5 | /registro acepta edad 17 (criterios HIST-12: mínimo 18) | Pendiente de abrir |
+| 1 | La compra se confirma con el carrito vacío en /checkout | [Simonethg/minimoda-test#25](https://github.com/Simonethg/minimoda-test/issues/25) |
+| 2 | El envío no es gratis en Argentina ni con $84.000 en /checkout | [Simonethg/minimoda-test#26](https://github.com/Simonethg/minimoda-test/issues/26) |
+| 3 | No hay campo de cupón en /checkout (MINIMODA10) | [Simonethg/minimoda-test#27](https://github.com/Simonethg/minimoda-test/issues/27) |
+| 4 | /creditos dice «10% de interés» (el kit dice «sin interés») | [Simonethg/minimoda-test#28](https://github.com/Simonethg/minimoda-test/issues/28) |
+| 5 | /registro acepta edad 17 (criterios HIST-12: mínimo 18) | [Simonethg/minimoda-test#29](https://github.com/Simonethg/minimoda-test/issues/29) |
 
-Abajo queda el texto que se usó en cada issue.
+Abajo queda el texto usado en cada issue.
 
 ---
 
-## Issue 1 (candidato)
+## Issue 1 · [abierto en #25](https://github.com/Simonethg/minimoda-test/issues/25)
 
 **Título:** La compra se confirma con el carrito vacío en /checkout
 
@@ -39,7 +39,7 @@ Abajo queda el texto que se usó en cada issue.
 
 ---
 
-## Issue 2 (candidato)
+## Issue 2 · [abierto en #26](https://github.com/Simonethg/minimoda-test/issues/26)
 
 **Título:** El envío no es gratis en Argentina ni con $84.000 en /checkout (el banner dice desde $80.000)
 
@@ -63,7 +63,7 @@ CHANGELOG.md 0.9.0: «Se subió el umbral de envío gratis en Argentina a $80.00
 
 ---
 
-## Issue 3 (candidato)
+## Issue 3 · [abierto en #27](https://github.com/Simonethg/minimoda-test/issues/27)
 
 **Título:** No hay campo de cupón en /checkout (MINIMODA10 según manual y changelog 0.9.1)
 
@@ -87,7 +87,7 @@ Manual §3: «Cupón de descuento (opcional). El de bienvenida es MINIMODA10 (10
 
 ---
 
-## Issue 4 (candidato)
+## Issue 4 · [abierto en #28](https://github.com/Simonethg/minimoda-test/issues/28)
 
 **Título:** /creditos dice «10% de interés» y el resto del sitio y el kit dicen «sin interés»
 
@@ -110,7 +110,7 @@ Manual §3: «Cupón de descuento (opcional). El de bienvenida es MINIMODA10 (10
 
 ---
 
-## Issue 5 (candidato)
+## Issue 5 · [abierto en #29](https://github.com/Simonethg/minimoda-test/issues/29)
 
 **Título:** /registro acepta edad 17; los criterios HIST-12 dicen mínimo 18
 

@@ -1,7 +1,11 @@
-# Issues de la Clase 5 listos para abrir en `Simonethg/minimoda-test`
+# Issues de la Clase 5 creados en `Simonethg/minimoda-test`
 
-Abrilos con **tu propia cuenta (`arianesomoza`)** en:
-https://github.com/Simonethg/minimoda-test/issues/new
+> **Estado:** `[x]` Ya creados con la cuenta **`arianesomoza`** en `Simonethg/minimoda-test`:
+> - Issue 1 → [#25](https://github.com/Simonethg/minimoda-test/issues/25)
+> - Issue 2 → [#26](https://github.com/Simonethg/minimoda-test/issues/26)
+> - Issue 3 → [#27](https://github.com/Simonethg/minimoda-test/issues/27)
+> - Issue 4 → [#28](https://github.com/Simonethg/minimoda-test/issues/28)
+> - Issue 5 → [#29](https://github.com/Simonethg/minimoda-test/issues/29)
 
 Formato de la guía de la Clase 5: título con lo observado en pantalla, qué afirma el kit, pasos con datos sintéticos, esperado vs. actual, evidencia en [`clase-05-onboarding/evidencias/`](clase-05-onboarding/evidencias/) e hipótesis sin cerrar el problema.
 
