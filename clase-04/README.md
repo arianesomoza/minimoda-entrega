@@ -33,6 +33,8 @@ npx playwright show-report                   # reporte HTML
 - `evidencias/reporte-html/` y `evidencias/reporte-html.png`: reporte HTML de Playwright.
 - `evidencias/verde-enganoso-sin-clic.txt`: con el clic en «Confirmar compra» comentado, PAGO-01 **falla** (`getByRole('status')` no aparece). La assertion prueba la compra, no solo que la página abrió.
 - `evidencias/hook-pre-deny.txt`: simulación del hook `preToolUse`: `test.skip` en `tests/` → `{"permission":"deny", "user_message":"No saltees tests para conseguir verde."}`; un test normal → `allow`.
+- `evidencias/hook-test-skip-deny-windows.png`: ejecución real en esta máquina Windows de `scripts/cursor-pre-tests.cjs` y `scripts/claude-pre-tests.cjs` bloqueando (`deny`) la inserción de `test.skip` en `PAGO-01` (`tests/pago.spec.ts`), y permitiendo (`allow`) la edición sin `test.skip`.
+- `evidencias/config-permisos-y-hooks.png`: captura de la configuración de permisos y hooks del proyecto (`.claude/settings.json`, `.cursor/hooks.json` y `AGENTS.md`), sin datos sensibles.
 - Capturas de la UI real: `compra-confirmada-PAGO-01.png`, `error-cvv-12-PAGO-02.png`, `tarjeta-rechazada-PAGO-03.png`.
 - Revisión del diff: `grep -rn "toBeTruthy\|test.only\|test.skip\|test.fixme" tests/` no encuentra nada (y `forbidOnly: true` en la config).
 
@@ -64,7 +66,7 @@ Script: `evidencias/cli/demo-permisos-y-hooks.sh` · salida: `evidencias/cli/dem
 - **Qué entrego:**
   - `[x]` `tests/pago.spec.ts` (`PAGO-01`, `PAGO-02`, `PAGO-03` — **3 passed** en `11.9s` contra `https://minimoda-navy.vercel.app/` el 14/12/2026).
   - `[x]` `AGENTS.md`, `tests/AGENTS.md`, `.cursor/rules/minimoda-testing.mdc`, skill `caso-a-playwright` y hooks en `.cursor/hooks.json` y `.claude/settings.json` (`scripts/`).
-  - `[x]` Evidencias de corrida, verde engañoso, reporte HTML y simulación de permisos/hooks en `evidencias/`.
+  - `[x]` Evidencias de corrida, verde engañoso, reporte HTML, captura de configuración ([`evidencias/config-permisos-y-hooks.png`](evidencias/config-permisos-y-hooks.png)) y bloqueo real de `test.skip` en `PAGO-01` ejecutado en esta máquina ([`evidencias/hook-test-skip-deny-windows.png`](evidencias/hook-test-skip-deny-windows.png)).
   - `[x]` PR abierto desde `clase-04-checkout` ([PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8)).
   - `[ ]` **[HACER A MANO]** Capturas de permisos, preferencia de usuario y `deny` en vivo del hook con tu propia sesión de la CLI (ver pasos arriba).
 - **Links:**
