@@ -32,6 +32,9 @@ Archivos: `consultas.sql` (todas mis consultas, = «Copiar mis consultas») · `
 | **Hipótesis** | H1: en algunos pedidos el descuento se calculó sobre subtotal + envío. H2: el error depende del canal (app vs web). H3: depende de la versión. |
 | **Consultas** | 2A (descuento ≠ 15 % del subtotal), 2B (agrupado por versión, canal y envío), 2C (¿coincide con 15 % de subtotal + envío?) — ver `consultas.sql` |
 | **Resultado** | 2A: **16 de 44** pedidos MODA15 con descuento mal; la `diferencia` es **siempre 525** (= 15 % de $3.500 de envío). 2B: los 16 errores están todos en **versión 2.4.0 y con envío** (app 11/11, web 5/5); 0 errores en 2.3.1 y 0 en pedidos sin envío, en ambos canales. 2C: en los 16 el descuento es exactamente `ROUND((subtotal + envio) × 0,15)`. |
+| **Pasos para reproducir** | 1) Abrir `minimoda.sql` (o la [página de práctica](https://simonethg.github.io/minimoda-test/practicas/clase-08/kit/)). 2) Ejecutar la consulta `2A` de `consultas.sql` (`WHERE cupon = 'MODA15' AND descuento <> ROUND(subtotal * 0.15)`). 3) Ejecutar `2B` y `2C` para cruzar por versión, canal y envío. |
+| **Esperado vs. obtenido** | **Esperado:** 0 filas en `2A` (descuento = `15 %` solo sobre `subtotal`). **Obtenido:** 16 pedidos afectados en versión 2.4.0 con envío (ej. pedido 1074: subtotal $38.000, envío $3.500, esperado $5.700, aplicado $6.225, diferencia $525). |
+| **Impacto** | Se descuenta **$525 de más** en cada pedido afectado ($8.400 de pérdida acumulada en 16 pedidos), alterando la facturación reportada por Finanzas. |
 | **Conclusión** | Lo que prueba la consulta: desde la versión 2.4.0, cuando el pedido tiene envío, el descuento de MODA15 se calcula sobre subtotal + envío (se descuentan $525 de más por pedido; $8.400 en total). **H2 se cae** (pasa igual en app y web). **H1 y H3 quedan en pie juntas.** Suposición (no lo prueba la base): que el cambio esté en el cálculo del descuento introducido en 2.4.0. |
 | **Si te sobra tiempo** | Con la misma regla, CYBER20 tiene 9 de 19 pedidos mal y BIENVENIDA10 3 de 10 (consulta 2D). La regla 3 (total = subtotal − descuento + envío) se cumple en los 183 pedidos (2E): el total es coherente con el descuento guardado, el error está en el descuento. |
 
@@ -44,6 +47,9 @@ Archivos: `consultas.sql` (todas mis consultas, = «Copiar mis consultas») · `
 | **Hipótesis** | Se vendieron (pagaron) más unidades de las que había. |
 | **Consulta** | 3 (ventas de la campera en orden) y 3B (acumulado de unidades **pagadas** contra `stock_inicial`) |
 | **Resultado** | stock_inicial 12; 15 unidades pagadas en 11 pedidos (el 1056 está cancelado y no cuenta). El stock llega a 0 con el pedido **1114** (14/11 23:09:13 UTC). Después se pagan **1115, 1116 y 1117**, 1 unidad cada uno, el **14/11 a las 23:15:02, :03 y :05 UTC** (20:15 de Argentina): **3 pedidos en 3 segundos**, todos en versión **2.4.0**, con cupón **CYBER20**, de app (1115) y web (1116, 1117), de 3 clientes distintos. Resultado final 12 − 15 = −3, que coincide con stock_actual (3C). |
+| **Pasos para reproducir** | 1) Abrir `minimoda.sql`. 2) Ejecutar las consultas `3`, `3B` y `3C` de `consultas.sql` sobre el producto id `7` (Campera Puffer Rosa) ordenadas por fecha/hora de pedido. |
+| **Esperado vs. obtenido** | **Esperado:** el acumulado de unidades pagadas nunca supera `stock_inicial` (`12`) y `stock_actual >= 0`. **Obtenido:** `15` unidades pagadas y `stock_actual = -3` tras los pedidos `1115`, `1116` y `1117` en 3 segundos. |
+| **Impacto** | Se cobraron **3 unidades sin inventario real**, generando quiebre de stock, posibles cancelaciones post-pago y reclamos de clientes. |
 | **Conclusión** | Prueba: la tienda aceptó y cobró 3 unidades sin stock, en los pedidos 1115, 1116 y 1117. Lo que tienen en común: casi simultáneos, versión 2.4.0, durante el Cyber (CYBER20). Suposición: falta un control de stock al pagar o hay una condición de carrera cuando entran pedidos al mismo tiempo. |
 
 ## Reto 4 · Defecto para Qase
@@ -58,3 +64,23 @@ CYBER20 vale del 13/11 al 15/11 inclusive en hora de Argentina (en la tabla `cup
 
 - Regla 4: el pago PAY-7F3K9Q está en dos pedidos pagados (1083 y 1084).
 - Los clientes 9 y 27 no tienen email (es el ejemplo del modelo de la guía).
+
+## Entrega
+
+- **Qué pedía la consigna:** investigar bugs con consultas SQL en la base de práctica de MiniModa, redactar el informe corto del bug y cargar un defecto en Qase con la evidencia SQL.
+- **Qué entrego:**
+  - `[x]` Consultas SQL (`consultas.sql`), script de ejecución (`correr_consultas.py`), salida completa (`resultados.md`) e informe en este `README.md` (con pasos, esperado/obtenido, impacto y conclusión).
+  - `[x]` Defecto `D-1` (`MODA15`) y defecto opcional `D-2` (stock negativo) documentados en `defecto-qase.md` y cargados en Qase (`Major`, `Open`) con capturas en `evidencias/clase8-defecto.png` y `evidencias/clase8-defecto-2.png`.
+  - `[ ]` **[HACER A MANO]** Pegar el enlace de esta entrega en el grupo de Telegram del curso.
+- **Links:**
+  - Carpeta en GitHub: https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-08-sql
+  - Qase `D-1` (privado, requiere sesión): https://app.qase.io/defect/MM/view/1
+  - Qase `D-2` (privado, requiere sesión): https://app.qase.io/defect/MM/view/2
+
+### Texto listo para pegar en Telegram
+```text
+Hola! Comparto mi entrega de la Clase 8 (SQL para QA sobre MiniModa):
+https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-08-sql
+
+Incluye las consultas en consultas.sql, resultados.md, el informe del bug de MODA15 y stock negativo, y la evidencia de los defectos D-1 y D-2 cargados en Qase.
+```
