@@ -17,22 +17,20 @@ Leyenda: `[x]` ya está en el repo · `[ ]` lo tenés que hacer vos con tu cuent
 |---|---|---|---|---|
 | 1 | `clase-01/` | [x] práctica, capturas, Qase MM-1 a MM-3 | [ ] pegar link | https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-01 |
 | 2 | `clase-2-mcp/` | [x] MCP propio, casos, CAPACIDADES | [ ] captura `/mcp` con tu sesión (`evidencia/08-mcp-mi-cli.png`) | https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-2-mcp |
-| 3 | `auditoria-agente-minimoda/` | [x] 6 hallazgos y evidencias | [ ] repo público aparte `auditoria-agente-minimoda` (opcional) | https://github.com/arianesomoza/minimoda-entrega/tree/main/auditoria-agente-minimoda |
-| 4 | `clase-04/` | [x] 3 tests, AGENTS.md, skill, hooks | [ ] capturas con tu CLI (permisos, preferencia, deny en vivo) | https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-04 |
-| 5 | `clase-05-onboarding/` | [x] mapa, tabla, Qase MM-4 a MM-6, issues #15–#19 | nada | https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-05-onboarding |
-| 6 | `clase-06/` | [x] Bruno, k6, informe | [ ] 3 issues, rama `clase-06-api` y PR **sin mergear** | el link del PR |
-| 7 | `clase-07-accesibilidad/` | [x] tabla, Lighthouse, axe, Orca | [ ] 3 issues (2 `accesibilidad`, 1 `visual`) | https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-07-accesibilidad |
+| 3 | `auditoria-agente-minimoda/` | [x] 6 hallazgos, evidencias y repo público `arianesomoza/auditoria-agente-minimoda` | nada | https://github.com/arianesomoza/auditoria-agente-minimoda |
+| 4 | `clase-04/` | [x] 3 tests, AGENTS.md, skill, hooks, PR #8 | [ ] capturas con tu CLI (permisos, preferencia, deny en vivo) | https://github.com/arianesomoza/minimoda-entrega/pull/8 |
+| 5 | `clase-05-onboarding/` | [x] mapa, tabla, Qase MM-4 a MM-6 | [ ] abrir tus 5 issues en `Simonethg/minimoda-test` (`ISSUES-CLASE-5.md`) | https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-05-onboarding |
+| 6 | `clase-06/` | [x] Bruno, k6, informe, issues #1–#3, PR #4 sin mergear | nada | https://github.com/arianesomoza/minimoda-entrega/pull/4 |
+| 7 | `clase-07-accesibilidad/` | [x] tabla, Lighthouse, axe, Orca, issues #5–#7 | nada | https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-07-accesibilidad |
 | 8 | `clase-08-sql/` | [x] informe, D-1 y D-2 en Qase | nada | https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-08-sql |
 | 9 | `reportes-qa/` | [x] KPI, PDF, Data Studio | [ ] validar los KPI con un compañero | https://github.com/arianesomoza/minimoda-entrega/tree/main/reportes-qa |
 
 ## Orden recomendado para lo que falta
-1. [ ] Crear las 4 etiquetas y los 6 issues **en el orden de `ISSUES-PARA-CREAR.md`**: issues de la Clase 6 (#1 a #3), después el PR (#4), después los de la Clase 7 (#5 a #7).
-2. [x] La rama `clase-06-api` ya está subida con el informe apuntando a #1, #2 y #3. [ ] Falta abrir el PR en GitHub (base `main`, compare `clase-06-api`, descripción `Relacionado con #1, #2, #3`). No mergear.
-3. [x] El README de la Clase 7 y el README raíz ya apuntan a #5 a #7.
-4. [ ] Hacer las capturas de CLI de las clases 2 y 4.
-5. [ ] Validar los KPI de la Clase 9 con un compañero y anotarlo en `reportes-qa/README.md`.
-6. [x] README raíz actualizado.
-7. [ ] Pegar en Telegram los links de la tabla de arriba.
+1. [x] Etiquetas, issues #1–#3, PR #4 (abierto sin mergear), issues #5–#7, PR #8 (`clase-04-checkout`) y repo público `arianesomoza/auditoria-agente-minimoda` ya creados.
+2. [ ] Abrir tus 5 issues de la Clase 5 en `Simonethg/minimoda-test` con los textos de [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md).
+3. [ ] Hacer las capturas de CLI de las clases 2 y 4.
+4. [ ] Validar los KPI de la Clase 9 con un compañero y anotarlo en `reportes-qa/README.md`.
+5. [ ] Pegar en Telegram los links de la tabla de arriba.
 
 ## Cierre y certificado
 Los pasos de abajo no se pueden verificar ni ejecutar automáticamente (dependen de la plataforma Academia QA y de acciones manuales en GitHub):

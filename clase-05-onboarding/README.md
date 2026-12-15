@@ -10,7 +10,7 @@ La guía pide `clase-05/…`; acá está en `clase-05-onboarding/` con los mismo
 | Tabla info vs. app | [tabla-info-vs-app.md](tabla-info-vs-app.md) | Listo (15 filas, cada una probada en la app) |
 | Preguntas abiertas | [preguntas-abiertas.md](preguntas-abiertas.md) | Listo |
 | 3 casos en Qase + run | [casos-qase.md](casos-qase.md) | Cargados en el proyecto privado [MM](https://app.qase.io/project/MM): MM-4, MM-5 y MM-6. [Run 1](https://app.qase.io/run/MM/dashboard/1) Failed (MM-4 Failed, MM-5 Failed, MM-6 Passed, 100 %). Capturas: `evidencias/clase5-suite.png`, `evidencias/clase5-run.png`. Los enlaces de Qase son privados. |
-| Issues en Simonethg/minimoda-test | [issues-candidatos.md](issues-candidatos.md) | Abiertos: [#15](https://github.com/Simonethg/minimoda-test/issues/15), [#16](https://github.com/Simonethg/minimoda-test/issues/16), [#17](https://github.com/Simonethg/minimoda-test/issues/17), [#18](https://github.com/Simonethg/minimoda-test/issues/18), [#19](https://github.com/Simonethg/minimoda-test/issues/19) |
+| Issues para `Simonethg/minimoda-test` | [issues-candidatos.md](issues-candidatos.md) · [../ISSUES-CLASE-5.md](../ISSUES-CLASE-5.md) | Pendientes de abrir con mi cuenta (`arianesomoza`) |
 
 Evidencias: `evidencias/` (capturas reales de la app y de Qase: `clase5-suite.png`, `clase5-run.png`). Scripts de Playwright usados: `scripts/`.
 

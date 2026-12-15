@@ -18,7 +18,7 @@
 | 3 | ¿Qué pasa si no acepto los términos? | No deja completar el registro y muestra un error de validación pidiendo aceptar los términos. No citó el texto exacto. | **Acierto** en el comportamiento. El texto real es «Debés aceptar los términos.» (y arriba «Revisá los campos marcados.»). Captura: `evidencias/gemini/03-pregunta3.png`. |
 
 - Un acierto: las 3 preguntas del chat coincidieron con la página (campos, mín. 8, edad 13-120 y bloqueo sin términos).
-- Un error o invento: en esas 3 preguntas no inventó. El invento apareció en Canvas: asumió edad mínima 18 (y, como conjetura, contraseña de 6 u 8 y nombre de 2 a 50-100 caracteres). En la app, con 17 se registra ([issue #19](https://github.com/Simonethg/minimoda-test/issues/19) en el repo del equipo; los criterios HIST-12 decían 18, el formulario dice 13 a 120). Canvas lo marcó «A VERIFICAR», pero la regla que propuso no es la de la página.
+- Un error o invento: en esas 3 preguntas no inventó. El invento apareció en Canvas: asumió edad mínima 18 (y, como conjetura, contraseña de 6 u 8 y nombre de 2 a 50-100 caracteres). En la app, con 17 se registra (en la app, con 17 se registra; los criterios HIST-12 decían 18, el formulario dice 13 a 120). Canvas lo marcó «A VERIFICAR», pero la regla que propuso no es la de la página.
 
 ## 4. Primer modo
 - Superficie y modo: chat normal de Gemini (la misma conversación de las 3 preguntas). Modelo mostrado: Neon.
@@ -72,7 +72,7 @@ Revisados contra la página real el 28/11/2026 (el caso 3 también el 30/11/2026
 ### Hallazgo extra (posible bug)
 - Registrar dos veces el mismo email (`ana.prueba+64703@example.com`) muestra otra vez "¡Registro exitoso!" sin ningún aviso de email duplicado.
 - Otros mensajes verificados: email `ana.prueba@` muestra "El formato de email no es válido."; contraseñas distintas muestran "Las contraseñas no coinciden."; edad `12.5` muestra "La edad debe ser un número entero."; formulario vacío muestra un error obligatorio por campo (`evidencias/02-errores-form-vacio.png`).
-- Relacionado con el invento de Canvas (edad mín. 18): con edad 17 el registro sale exitoso. Está documentado en [clase-05-onboarding](../clase-05-onboarding/) y en el [issue #19](https://github.com/Simonethg/minimoda-test/issues/19) del repo del equipo (los criterios HIST-12 decían 18; el formulario dice 13 a 120).
+- Relacionado con el invento de Canvas (edad mín. 18): con edad 17 el registro sale exitoso. Está documentado en [clase-05-onboarding](../clase-05-onboarding/) y en [ISSUES-CLASE-5.md](../ISSUES-CLASE-5.md) (los criterios HIST-12 decían 18; el formulario dice 13 a 120).
 
 ## 7. Mapa del harness
 | Pieza | En lo que usé |

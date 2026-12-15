@@ -1,6 +1,8 @@
-# Issues listos para pegar en GitHub
+# Issues creados en GitHub
 
-Repo: https://github.com/arianesomoza/minimoda-entrega/issues/new
+> **Estado:** `[x]` Ya creados en `arianesomoza/minimoda-entrega` (`#1`, `#2`, `#3`, PR `#4` abierto sin mergear, `#5`, `#6`, `#7`) y PR `#8` de Clase 4.
+
+Repo: https://github.com/arianesomoza/minimoda-entrega/issues
 
 **El orden importa porque GitHub numera issues y PR en una sola secuencia.** Los README ya apuntan a estos números:
 

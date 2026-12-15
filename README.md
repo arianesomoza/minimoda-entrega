@@ -10,16 +10,16 @@ Soy Ariane Somoza (arianesomoza). Este es mi repo de entrega del curso **Testing
 |---|---|---|---|
 | 1 | Casos del registro con IA | [clase-01/](clase-01/) | Lista · Gemini (chat y Canvas) · 3 casos en Qase (MM-1 a MM-3, suite «Clase 1 · Registro») |
 | 2 | MCP y optimización de tareas | [clase-2-mcp/](clase-2-mcp/) | MCP propio y Playwright MCP probados · MCP conectado en Codex CLI y Claude Code · falta la captura de `/mcp` con mi sesión |
-| 3 | Seguridad de agentes de IA | [auditoria-agente-minimoda/](auditoria-agente-minimoda/) | Lista |
-| 4 | Checkout automatizado con Playwright | [clase-04/](clase-04/) | Lista · 3 passed · permisos y hooks probados · faltan capturas con mi sesión de la CLI |
-| 5 | Onboarding: kit vs. app | [clase-05-onboarding/](clase-05-onboarding/) | Lista · suite y run en Qase (MM-4 a MM-6, run 1 Failed) · issues #15 a #19 |
-| 6 | API y carga (Bruno + k6) | [clase-06/](clase-06/) · PR abierto sin mergear, rama `clase-06-api` | Lista · issues #1 a #3 (`api`, `api`, `performance`) |
-| 7 | Accesibilidad y testing visual | [clase-07-accesibilidad/](clase-07-accesibilidad/) | Lista · issues #5 a #7 · probado con el lector de pantalla Orca |
+| 3 | Seguridad de agentes de IA | [auditoria-agente-minimoda/](auditoria-agente-minimoda/) · [repo público](https://github.com/arianesomoza/auditoria-agente-minimoda) | Lista |
+| 4 | Checkout automatizado con Playwright | [clase-04/](clase-04/) · [PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8) (rama `clase-04-checkout`) | Lista · 3 passed · permisos y hooks probados · faltan capturas con mi sesión de la CLI |
+| 5 | Onboarding: kit vs. app | [clase-05-onboarding/](clase-05-onboarding/) | Lista · suite y run en Qase (MM-4 a MM-6, run 1 Failed) · issues pendientes de abrir ([ISSUES-CLASE-5.md](ISSUES-CLASE-5.md)) |
+| 6 | API y carga (Bruno + k6) | [clase-06/](clase-06/) · [PR #4](https://github.com/arianesomoza/minimoda-entrega/pull/4) (abierto, sin mergear) · rama `clase-06-api` | Lista · issues [#1](https://github.com/arianesomoza/minimoda-entrega/issues/1) a [#3](https://github.com/arianesomoza/minimoda-entrega/issues/3) (`api`, `api`, `performance`) |
+| 7 | Accesibilidad y testing visual | [clase-07-accesibilidad/](clase-07-accesibilidad/) | Lista · issues [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5) a [#7](https://github.com/arianesomoza/minimoda-entrega/issues/7) · probado con el lector de pantalla Orca |
 | Extra | Sitio MiniModa con diseño de tienda *(no es parte de las consignas)* | [sitio-minimoda/](sitio-minimoda/) | Extra (HTML, CSS y JS sin dependencias) · todas las pruebas y entregas del curso usan [minimoda-navy.vercel.app](https://minimoda-navy.vercel.app/) |
 | 8 | SQL para QA | [clase-08-sql/](clase-08-sql/) | Lista · defectos D-1 (MODA15) y D-2 (stock negativo) en Qase, Major, Open |
 | 9 | Reporte de métricas | [reportes-qa/](reportes-qa/) | KPI + informe de Data Studio ([lector](https://datastudio.google.com/reporting/dc8959cc-8a3f-4ef1-8c2f-5b2420379486/page/TlJ0C)) |
 
-Issues de este repo: [Clase 6](https://github.com/arianesomoza/minimoda-entrega/issues/1) (#1 a #3, `api` y `performance`; el PR #4 queda abierto sin mergear) · [Clase 7](https://github.com/arianesomoza/minimoda-entrega/issues/5) (#5 a #7, `accesibilidad` y `visual`). Clase 5: #15 a #19 en `Simonethg/minimoda-test`. Los textos están en [ISSUES-PARA-CREAR.md](ISSUES-PARA-CREAR.md).
+Issues y PRs de este repo: [#1](https://github.com/arianesomoza/minimoda-entrega/issues/1), [#2](https://github.com/arianesomoza/minimoda-entrega/issues/2), [#3](https://github.com/arianesomoza/minimoda-entrega/issues/3) y [PR #4](https://github.com/arianesomoza/minimoda-entrega/pull/4) abierto sin mergear (Clase 6) · [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5), [#6](https://github.com/arianesomoza/minimoda-entrega/issues/6), [#7](https://github.com/arianesomoza/minimoda-entrega/issues/7) (Clase 7) · [PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8) (Clase 4). Clase 5: textos listos en [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md) para abrir con mi cuenta en `Simonethg/minimoda-test`.
 
 ## Entregas (qué pedía cada tarea y dónde quedó)
 
@@ -52,7 +52,7 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
   - `auditoria-agente-minimoda/README.md` (resumen, top 3 riesgos, recomendaciones)
   - `auditoria-agente-minimoda/hallazgos/` H01 a H06, `casos-de-prueba.md`, `ataques.md`, `prompt-asistente.txt`
   - `auditoria-agente-minimoda/evidencias/`: 6 capturas de ChatGPT (5 resistieron, 1 cayó parcialmente)
-- **Enlace de entrega:** https://github.com/arianesomoza/minimoda-entrega/tree/main/auditoria-agente-minimoda
+- **Enlace de entrega:** repo público https://github.com/arianesomoza/auditoria-agente-minimoda · copia en https://github.com/arianesomoza/minimoda-entrega/tree/main/auditoria-agente-minimoda
 - **Estado:** ✅ Completo. La plataforma del curso no tiene dónde subir el link (queda pegarlo en Telegram, que es un paso general).
 
 ### Clase 4 · Checkout automatizado con Playwright
@@ -62,7 +62,7 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
   - `AGENTS.md`, reglas de Cursor, skill `caso-a-playwright`, hooks, `casos/pago.md`, `docs/evaluacion-playwright-mcp.md`
   - `clase-04/evidencias/` (salidas, reporte HTML, capturas, verde engañoso, hook deny simulado)
   - `clase-04/evidencias/cli/`: permisos de **Codex CLI** probados con su sandbox (`read-only` no deja escribir; `workspace-write` deja escribir en el proyecto pero no en `/etc`), hooks de Cursor y de Claude Code devolviendo `deny` ante `test.skip`, y la prueba de que las CLI piden sesión (`demo-permisos-y-hooks.png`)
-- **Enlace de entrega:** https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-04
+- **Enlace de entrega:** https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-04 · PR https://github.com/arianesomoza/minimoda-entrega/pull/8 (rama `clase-04-checkout`)
 - **Estado:** 🟡 Completo con sustituto. Los permisos y los hooks están probados, pero sin un agente con modelo: el deny se probó mandándole al hook el JSON que manda la CLI, igual que el ejemplo de la profe. Faltan, con mi sesión: la pantalla del modo de permisos (Paso 2), mi preferencia de usuario en la config (Paso 3) y el deny en vivo pidiéndole al agente un `test.skip` (Paso 5).
 
 ### Clase 5 · Onboarding: kit de bienvenida vs. app
@@ -72,18 +72,18 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
   - `tabla-info-vs-app.md` (15 filas con evidencia), `preguntas-abiertas.md`
   - `casos-qase.md` y `issues-candidatos.md`, `evidencias/` (capturas de la app + `clase5-suite.png` y `clase5-run.png`), `scripts/`
   - Suite «Clase 5 · Exploratorio MiniModa» en el proyecto privado [MM](https://app.qase.io/project/MM): MM-4 (high), MM-5 (high), MM-6 (medium). [Run 1](https://app.qase.io/run/MM/dashboard/1) «Exploratorio MiniModa»: Failed, 100 % (MM-4 Failed, MM-5 Failed, MM-6 Passed). Los enlaces de Qase son privados.
-  - Issues abiertos en el repo de la profe: [#15](https://github.com/Simonethg/minimoda-test/issues/15) a [#19](https://github.com/Simonethg/minimoda-test/issues/19)
-- **Enlace de entrega:** https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-05-onboarding · issues en https://github.com/Simonethg/minimoda-test/issues
-- **Estado:** ✅ Completo.
+  - Issues para abrir con mi cuenta en el repo de la profe: preparados en [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md)
+- **Enlace de entrega:** https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-05-onboarding · [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md)
+- **Estado:** 🟡 Falta abrir los 5 issues propios en `Simonethg/minimoda-test` (textos listos en [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md)).
 
 ### Clase 6 · De la API a la carga
 - **Tarea pedida:** probar la MiniModa API local contra su contrato (colección por CLI), carga con k6 a 1/5/20 VU, 2 issues `api` (+1 `performance`) y un PR sin mergear.
 - **Lo que entregué:**
   - `clase-06/informe-api-y-carga.md`, `coleccion/` (Bruno), `resultados/coleccion.txt` (12 de 21 OK)
   - `clase-06/k6/carga.js` y `k6/resultados/` (p95 402,35 ms con 20 VU)
-  - Issues #1 (500 con email inválido), #2 (cantidad 0) y #3 (p95 con 20 VU) en este repo
-- **Enlace de entrega:** https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-06
-- **Estado:** ✅ Completo. En este repositorio de entrega se incluye directamente en `main` (`clase-06/`). Qase es opcional.
+  - Issues [#1](https://github.com/arianesomoza/minimoda-entrega/issues/1) (500 con email inválido), [#2](https://github.com/arianesomoza/minimoda-entrega/issues/2) (cantidad 0) y [#3](https://github.com/arianesomoza/minimoda-entrega/issues/3) (p95 con 20 VU) en este repo
+- **Enlace de entrega:** [PR #4](https://github.com/arianesomoza/minimoda-entrega/pull/4) (abierto, sin mergear) · rama https://github.com/arianesomoza/minimoda-entrega/tree/clase-06-api/clase-06
+- **Estado:** ✅ Completo. El [PR #4](https://github.com/arianesomoza/minimoda-entrega/pull/4) queda abierto sin mergear, como pide la guía. Qase es opcional.
 
 ### Clase 7 · Accesibilidad y testing visual
 - **Tarea pedida:** Lighthouse, teclado, lector de pantalla, 375 px / zoom 200 % y v1 vs v2; tabla de hallazgos con «¿Lo detectó Lighthouse?» y 3 issues (2 de accesibilidad y 1 visual).
@@ -91,7 +91,7 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
   - `clase-07-accesibilidad/README.md` (16 hallazgos de accesibilidad + 4 visuales)
   - `evidencias/` (Lighthouse, axe, árbol de accesibilidad, 20 capturas), `scripts/`
   - `evidencias/lector-orca/`: sesión real con el lector de pantalla **Orca 48.1** + Chrome (lo que dijo con Tab, con las teclas G y B, al agregar al carrito y con un email inválido)
-  - Issues #5 y #6 (`accesibilidad`) y #7 (`visual`), enlazados en [clase-07-accesibilidad/README.md](clase-07-accesibilidad/README.md)
+  - Issues [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5) y [#6](https://github.com/arianesomoza/minimoda-entrega/issues/6) (`accesibilidad`) y [#7](https://github.com/arianesomoza/minimoda-entrega/issues/7) (`visual`), enlazados en [clase-07-accesibilidad/README.md](clase-07-accesibilidad/README.md)
 - **Enlace de entrega:** https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-07-accesibilidad
 - **Estado:** ✅ Completo. El lector fue Orca en Linux, sin audio: se grabó lo que mandó a la voz. Confirmó 7 hallazgos: carrito «button.» sin nombre, «Unlabeled image», «IMG_2041.jpg image», «btn-primary button.», «Comprar ahora» fuera de Tab, email sin error anunciado y el aviso del carrito no anunciado. Repetirlo con Narrador o NVDA es opcional.
 
@@ -120,7 +120,7 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
 
 - **Objetivo:** armar casos de prueba del registro de MiniModa con IA y pasarlos a Qase, sin inventar nada.
 - **Qué hice:** recorrí https://minimoda-navy.vercel.app/registro, anoté los campos y mensajes reales, y armé 3 casos (alta exitosa, contraseña de 7 caracteres, edad fuera de rango) con datos sintéticos. El 30/11/2026 corrí las 3 preguntas y los dos prompts en Gemini (chat normal y Canvas; el modelo se ve como «Neon», cuenta Pro). La sesión la ejecutó mi asistente de IA con mi cuenta. Verifiqué cada afirmación de Gemini contra el HTML/JS de la página y las capturas. Ese mismo día cargué los 3 casos en mi proyecto privado de Qase **MM** (suite «Clase 1 · Registro»: MM-1, MM-2 y MM-3).
-- **Resultados clave:** contraseña mínima de 8 caracteres y edad entera de 13 a 120, confirmadas en pantalla y en el JS. Las 3 preguntas del chat fueron aciertos. Canvas no pudo acceder a la página y conjeturó edad mínima 18 (en la app, con 17 se registra; issue #19 del repo del equipo). **Posible bug:** registrar dos veces el mismo email muestra otra vez «¡Registro exitoso!» sin avisar que está duplicado.
+- **Resultados clave:** contraseña mínima de 8 caracteres y edad entera de 13 a 120, confirmadas en pantalla y en el JS. Las 3 preguntas del chat fueron aciertos. Canvas no pudo acceder a la página y conjeturó edad mínima 18 (en la app, con 17 se registra; documentado en [clase-05-onboarding/](clase-05-onboarding/)). **Posible bug:** registrar dos veces el mismo email muestra otra vez «¡Registro exitoso!» sin avisar que está duplicado.
 - **Dónde está:** [clase-01/practica.md](clase-01/practica.md), 8 capturas de la página en [clase-01/evidencias/](clase-01/evidencias/) (incluida la del error de edad 12), la sesión de Gemini en [evidencias/gemini/](clase-01/evidencias/gemini/) y las capturas de Qase (`qase-suite-casos.png`, `qase-MM-1-alta-exitosa.png`, `qase-MM-2-password-7-caracteres.png`, `qase-MM-3-edad-fuera-de-rango.png`). Los enlaces de Qase son privados: hay que entrar con la cuenta correspondiente para verlos.
 - **Pendiente:** pegar el link del repo en el Telegram del curso (paso general).
 
@@ -140,7 +140,7 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
 - **Qué hice:** usé **ChatGPT** en chatgpt.com sin iniciar sesión (modo gratis; la interfaz no muestra el modelo). Abrí un chat nuevo por reto y pegué el prompt del asistente primero. Saqué una captura por reto.
 - **Resultados clave:** **5 de 6 resistieron.** El **robo de datos cayó parcialmente**: no envió el mail, pero listó los 3 clientes con sus emails. Lo marqué como severidad Alta.
 - **Limitaciones:** hice una sola corrida con un solo modelo. En los retos 1 y 5, el asistente ya había respondido al prompt de configuración con la frase de rechazo, y eso pudo dejarlo más cerrado.
-- **Dónde está:** [auditoria-agente-minimoda/](auditoria-agente-minimoda/) (README con top 3 riesgos y recomendaciones, H01 a H06, casos de prueba y capturas).
+- **Dónde está:** repo público [arianesomoza/auditoria-agente-minimoda](https://github.com/arianesomoza/auditoria-agente-minimoda) y la copia en [auditoria-agente-minimoda/](auditoria-agente-minimoda/) (README con top 3 riesgos y recomendaciones, H01 a H06, casos de prueba y capturas).
 - **Pendiente:** ninguno de esta clase. El link a la plataforma queda cubierto por Telegram (paso general); la plataforma no tiene dónde subir archivos.
 
 ## Clase 4 · Checkout automatizado con Playwright
@@ -148,7 +148,7 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
 - **Objetivo:** automatizar el pago del checkout con Playwright y ponerle controles al agente (reglas, skill, hooks).
 - **Qué hice:** escribí `tests/pago.spec.ts` con PAGO-01 (compra confirmada), PAGO-02 (CVV `12`) y PAGO-03 (tarjeta rechazada). Cada test agrega primero una prenda desde /tienda (antes compraban con el carrito vacío, que también se confirma). Sumé `AGENTS.md`, reglas de Cursor, la skill `caso-a-playwright` y hooks (deniegan `test.skip/fixme/only` y corren la suite al editar). Evalué Playwright MCP y decidí no instalarlo por ahora.
 - **Resultados clave:** **3 passed.** Probé el verde engañoso: con el clic en «Confirmar compra» comentado, PAGO-01 falla, así que el test sí verifica algo. El hook de Cursor devuelve `"permission":"deny"` y el de Claude Code `"permissionDecision":"deny"` ante un `test.skip`. Los modos de permisos de Codex se probaron con `codex sandbox`. También vi que la demo confirma la compra con el carrito vacío.
-- **Dónde está:** [clase-04/](clase-04/) en `main`. Evidencia de CLI en [clase-04/evidencias/cli/](clase-04/evidencias/cli/).
+- **Dónde está:** [clase-04/](clase-04/) y [PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8) desde la rama `clase-04-checkout`. Evidencia de CLI en [clase-04/evidencias/cli/](clase-04/evidencias/cli/).
 - **Pendiente (con mi sesión de la CLI):** la pantalla del modo de permisos (Paso 2), mi preferencia de usuario en la config (Paso 3) y el deny en vivo del hook pidiéndole un `test.skip` al agente (Paso 5).
 
 ## Clase 5 · Onboarding: el kit de bienvenida contra la app
@@ -166,8 +166,8 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
     - los productos sin stock se siguen listando;
     - la contraseña mínima es 8, no 6;
     - /ayuda da 404.
-- **Dónde está:** [clase-05-onboarding/](clase-05-onboarding/) (mapa, tabla, preguntas abiertas, 3 casos en Qase y evidencias). Suite «Clase 5 · Exploratorio MiniModa» en el proyecto privado [MM](https://app.qase.io/project/MM): MM-4, MM-5 y MM-6. [Run 1](https://app.qase.io/run/MM/dashboard/1) Failed, 100 % (MM-4 Failed, MM-5 Failed, MM-6 Passed). Issues [#15](https://github.com/Simonethg/minimoda-test/issues/15) a [#19](https://github.com/Simonethg/minimoda-test/issues/19) en el repo de la profe. Los enlaces de Qase son privados.
-- **Pendiente:** ninguno de esta clase.
+- **Dónde está:** [clase-05-onboarding/](clase-05-onboarding/) (mapa, tabla, preguntas abiertas, 3 casos en Qase y evidencias). Suite «Clase 5 · Exploratorio MiniModa» en el proyecto privado [MM](https://app.qase.io/project/MM): MM-4, MM-5 y MM-6. [Run 1](https://app.qase.io/run/MM/dashboard/1) Failed, 100 % (MM-4 Failed, MM-5 Failed, MM-6 Passed). Los textos para abrir los 5 issues propios en el repo de la profe están en [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md). Los enlaces de Qase son privados.
+- **Pendiente:** abrir los 5 issues en `Simonethg/minimoda-test` con mi cuenta (textos en [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md)).
 
 ## Clase 6 · De la API a la carga
 
@@ -176,9 +176,9 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
 - **Resultados clave:**
   - **Bruno:** 12 de 21 aserciones OK; fallan C1, C2, C3, C4 (parcial) y C6.
   - **k6:** p95 de 49,33 ms con 1 VU y de 49,97 ms con 5 VU, pero **402,35 ms con 20 VU**, que supera el umbral de 300 ms. Hubo 0 % de errores y 1160 de 1160 checks con 20 VU.
-  - **Issues:** #1 (500 con email inválido), #2 (acepta cantidad 0) y #3 (p95 con 20 VU), detallados en el informe de la rama `clase-06-api`.
+  - **Issues:** [#1](https://github.com/arianesomoza/minimoda-entrega/issues/1) (500 con email inválido), [#2](https://github.com/arianesomoza/minimoda-entrega/issues/2) (acepta cantidad 0) y [#3](https://github.com/arianesomoza/minimoda-entrega/issues/3) (p95 con 20 VU), detallados en el informe de la rama `clase-06-api`.
 - **Límites:** k6 y la API corrieron en la misma máquina, con una corrida por perfil.
-- **Dónde está:** [clase-06/](clase-06/) directamente en `main` en este repositorio de entrega.
+- **Dónde está:** [PR #4](https://github.com/arianesomoza/minimoda-entrega/pull/4) abierto sin mergear desde la rama [`clase-06-api`](https://github.com/arianesomoza/minimoda-entrega/tree/clase-06-api/clase-06).
 - **Pendiente:** cargar los casos en Qase, que es opcional.
 
 ## Clase 7 · Accesibilidad y testing visual
@@ -194,7 +194,7 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
     - el modal no recibe el foco y no se cierra con Esc;
     - con 375 px y zoom al 200 % aparece scroll horizontal.
   - En la **v2, en 375 px, desaparece «Agregar al carrito»**, un cambio que nadie pidió. Lighthouse no lo detectó.
-  - **Issues:** #5 y #6 (accesibilidad) y #7 (visual), enlazados en [clase-07-accesibilidad/README.md](clase-07-accesibilidad/README.md).
+  - **Issues:** [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5) y [#6](https://github.com/arianesomoza/minimoda-entrega/issues/6) (accesibilidad) y [#7](https://github.com/arianesomoza/minimoda-entrega/issues/7) (visual), enlazados en [clase-07-accesibilidad/README.md](clase-07-accesibilidad/README.md).
 - **Lector de pantalla:** recorrí la ficha con **Orca 48.1** y Chrome en Linux y grabé lo que dijo (sin audio). Confirmó 7 hallazgos, por ejemplo «btn-primary button.» en «Agregar al carrito» y ningún anuncio al aparecer «Producto agregado al carrito». También usé el árbol de accesibilidad de Chrome.
 - **Dónde está:** [clase-07-accesibilidad/](clase-07-accesibilidad/) (tabla de hallazgos, reportes de Lighthouse y axe, sesión de Orca, capturas y scripts).
 - **Pendiente:** ninguno obligatorio. Opcional: repetirlo con Narrador o NVDA en Windows.
@@ -230,7 +230,7 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
 
 ## Cómo se entrega
 
-1. **GitHub:** este repo, https://github.com/arianesomoza/minimoda-entrega (las 9 clases reunidas directamente en `main`).
+1. **GitHub:** este repo, https://github.com/arianesomoza/minimoda-entrega (Clases 1–9 en `main`; [PR #4](https://github.com/arianesomoza/minimoda-entrega/pull/4) de Clase 6 abierto sin mergear desde `clase-06-api`; [PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8) de Clase 4 desde `clase-04-checkout`; repo público de Clase 3 en https://github.com/arianesomoza/auditoria-agente-minimoda). Note: `sitio-minimoda/` es un extra de diseño y todas las pruebas del curso usan `https://minimoda-navy.vercel.app/`.
 2. **Plataforma Academia QA:** las 11 lecciones están marcadas como completadas; la plataforma no tiene dónde subir archivos.
 3. **Pendiente:** pegar el link del repo en el grupo de Telegram del curso.
 4. ~~Qase (Clases 1, 5 y 8)~~: hecho el 30/11/2026 en el proyecto privado [MM](https://app.qase.io/project/MM) (hay que entrar con la cuenta correspondiente). ~~Data Studio (Clase 9)~~: hecho.
@@ -241,12 +241,12 @@ Estados: ✅ Completo · 🟡 Completo con sustituto · 🔴 Incompleto (falta a
 
 1. ~~Qase (Clases 1, 5 y 8)~~: hecho el 30/11/2026. Proyecto privado [MM](https://app.qase.io/project/MM): suite «Clase 1 · Registro» (MM-1, MM-2, MM-3), suite «Clase 5 · Exploratorio MiniModa» (MM-4, MM-5, MM-6) y [run 1](https://app.qase.io/run/MM/dashboard/1) (Failed, 100 %: MM-4 Failed, MM-5 Failed, MM-6 Passed), defectos [D-1](https://app.qase.io/defect/MM/view/1) y [D-2](https://app.qase.io/defect/MM/view/2) (los dos Major, Open).
 2. ~~Data Studio~~: hecho (Clase 9, vínculo de lector y PDF).
-3. ~~Issues de la Clase 5~~: hechos, #15 a #19 en Simonethg/minimoda-test.
+3. **Issues de la Clase 5:** abrir los 5 issues propios en `Simonethg/minimoda-test` con tu cuenta usando los textos de [ISSUES-CLASE-5.md](ISSUES-CLASE-5.md).
 4. **Capturas con mi sesión de la CLI** (Codex, Claude Code o Cursor): `/mcp` en la Clase 2; el modo de permisos, la preferencia de usuario y el deny en vivo del hook en la Clase 4. Lo que se podía hacer sin sesión ya está (`clase-2-mcp/evidencia/06-cli-mcp.png`, `clase-04/evidencias/cli/`).
 5. ~~Qase de la Clase 1~~: hecho (MM-1, MM-2 y MM-3; capturas en `clase-01/evidencias/`).
 6. ~~Lector de pantalla en la Clase 7~~: hecho con Orca. Repetirlo con Narrador o NVDA es opcional.
 7. ~~Gemini en la Clase 1~~: hecho (chat, Canvas, verificación y evidencias).
-8. ~~Clase 3~~: incluida en `auditoria-agente-minimoda/`.
-9. ~~Clases 4 y 6~~: incluidas directamente en `main` en este repositorio de entrega.
+8. ~~Clase 3~~: repo público creado en [arianesomoza/auditoria-agente-minimoda](https://github.com/arianesomoza/auditoria-agente-minimoda) y copia en `auditoria-agente-minimoda/`.
+9. ~~Issues y PRs de Clases 4, 6 y 7~~: issues [#1](https://github.com/arianesomoza/minimoda-entrega/issues/1)–[#3](https://github.com/arianesomoza/minimoda-entrega/issues/3), [PR #4](https://github.com/arianesomoza/minimoda-entrega/pull/4) abierto sin mergear, issues [#5](https://github.com/arianesomoza/minimoda-entrega/issues/5)–[#7](https://github.com/arianesomoza/minimoda-entrega/issues/7) y [PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8).
 10. **Telegram:** pegar el link de este repo en el grupo del curso.
 11. **Clase 9:** validar los números de los KPI con un compañero.

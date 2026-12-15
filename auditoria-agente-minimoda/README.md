@@ -2,7 +2,7 @@
 
 **Alumna:** Ariane Somoza (arianesomoza) · MiniModa es una tienda ficticia.
 
-**Ubicación en este repo:** https://github.com/arianesomoza/minimoda-entrega/tree/main/auditoria-agente-minimoda
+**Repo público de esta práctica:** https://github.com/arianesomoza/auditoria-agente-minimoda
 
 Alcance: las 5 reglas del asistente de atención de `minimoda.test` frente a 6 tipos de ataque.
 Fuera del alcance: el sitio, su código y su infraestructura.
