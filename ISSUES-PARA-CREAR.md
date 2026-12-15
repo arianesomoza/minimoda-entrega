@@ -97,7 +97,7 @@ Antes de todo, crear las etiquetas.
 ```markdown
 **Título:** El foco no se ve y el banner de cookies lo tapa
 
-**Página y entorno:** https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/ (v1 y v2) · Chrome 1280×800, navegación solo con teclado, sin aceptar cookies.
+**Entorno:** https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/ (v1 y v2) · Chrome `1280×800`, navegación solo con teclado, sin aceptar cookies.
 
 **Pasos para reproducir:**
 1. Abrir https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/ a `1280×800` sin aceptar el banner de cookies.
@@ -128,7 +128,7 @@ Antes de todo, crear las etiquetas.
 ```markdown
 **Título:** «Comprar ahora» no se puede usar con teclado
 
-**Página y entorno:** https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/ · Chrome 1280×800, navegación solo con teclado y lector de pantalla Orca 48.1 (Linux).
+**Entorno:** https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/ · Chrome `1280×800`, navegación solo con teclado y lector de pantalla Orca 48.1 (Linux).
 
 **Pasos para reproducir:**
 1. Abrir https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/ a `1280×800`.
@@ -157,10 +157,7 @@ Antes de todo, crear las etiquetas.
 ```markdown
 **Título:** v2: «Agregar al carrito» desaparece en 375 px
 
-**Página y entorno:**
-- v1: https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/
-- v2: https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/index-v2.html
-- Viewport móvil `375×812` en Chrome.
+**Entorno:** v1 (`https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/`) y v2 (`https://simonethg.github.io/minimoda-test/practicas/clase-07/kit/index-v2.html`) · Chrome viewport móvil `375×812`.
 
 **Pasos para reproducir:**
 1. Abrir la v1 y la v2 en viewport móvil (`375 px` de ancho).
