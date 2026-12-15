@@ -16,68 +16,76 @@ Antes de todo, crear las etiquetas.
 
 ---
 
-## Clase 6 · Issue A · etiqueta `api`
+## Clase 6 · Issue A (#1) · etiqueta `api`
 
 **Título:** `POST /pedidos con email inválido devuelve 500 sin el esquema Error (contrato: 400)`
 
 ```markdown
-**Entorno:** MiniModa API 1.0.0 · `MODO=con-defectos` · http://localhost:4000 (corrida del 30/11/2026)
+**Título:** POST /pedidos con email inválido devuelve 500 sin el esquema Error (contrato: 400)
 
-**Esperado (contrato):** `400` con el esquema `Error` (`codigo`, `mensaje`, `detalles`).
-Cita: `paths./pedidos.post.responses.400` + `components.schemas.Error`.
+**Entorno:** MiniModa API `1.0.0` · `MODO=con-defectos` · `http://localhost:4000` (corrida del 30/11/2026, Node 24)
 
-**Obtenido:** `500 {"mensaje":"Error interno."}`
+**Pasos para reproducir:**
+1. Crear un carrito y agregar 1 producto:
+   - `POST http://localhost:4000/carritos`
+   - `POST http://localhost:4000/carritos/<carritoId>/items` con `{"productoId":3,"cantidad":1}`
+2. Enviar `POST http://localhost:4000/pedidos` con `"email": "esto-no-es-un-email"`.
 
-**Pasos:**
-1. `POST /carritos` y agregar 1 producto.
-2. `POST /pedidos` con `"email": "esto-no-es-un-email"`.
+**Resultado obtenido:** responde `500 Internal Server Error` con `{"mensaje":"Error interno."}` (sin `codigo` ni `detalles`).
 
-**Impacto:** el cliente no puede distinguir un dato inválido de una falla del servidor.
-**Severidad propuesta:** media.
-**Evidencia:** `clase-06/informe-api-y-carga.md` (caso C6) y `clase-06/resultados/coleccion.txt`.
+**Resultado esperado:** según el contrato (`paths./pedidos.post.responses.400` + `components.schemas.Error`), debe responder `400` con `codigo`, `mensaje` y `detalles`.
+
+**Impacto:** el cliente no puede distinguir un error de validación de una falla interna del servidor. Severidad propuesta: media.
+
+**Evidencia:** `clase-06/informe-api-y-carga.md` (caso C6), `clase-06/resultados/coleccion.txt` y `clase-06/coleccion/C6 Formato de error email invalido.bru`.
 ```
 
-## Clase 6 · Issue B · etiqueta `api`
+## Clase 6 · Issue B (#2) · etiqueta `api`
 
 **Título:** `POST /carritos/{id}/items acepta cantidad 0 y responde 201 (contrato: 400, minimum 1)`
 
 ```markdown
-**Entorno:** MiniModa API 1.0.0 · `MODO=con-defectos` · http://localhost:4000 (corrida del 30/11/2026)
+**Título:** POST /carritos/{id}/items acepta cantidad 0 y responde 201 (contrato: 400, minimum 1)
 
-**Esperado (contrato):** `400` con el esquema `Error`.
-Cita: `components.schemas.NuevoItem.properties.cantidad.minimum=1` + `paths./carritos/{carritoId}/items.post.responses.400`.
+**Entorno:** MiniModa API `1.0.0` · `MODO=con-defectos` · `http://localhost:4000` (corrida del 30/11/2026, Node 24)
 
-**Obtenido:** `201` y el item queda con `cantidad: 0`.
-Además, `GET /carritos/{id}` devuelve `precioUnitario` como string (`"5600"`) en vez de `number` (caso C4).
+**Pasos para reproducir:**
+1. `POST http://localhost:4000/carritos`
+2. `POST http://localhost:4000/carritos/<carritoId>/items` con `{"productoId":3,"cantidad":0}`.
+3. `GET http://localhost:4000/carritos/<carritoId>`.
 
-**Pasos:**
-1. `POST /carritos`.
-2. `POST /carritos/{id}/items` con `{"productoId":3,"cantidad":0}`.
+**Resultado obtenido:** responde `201 Created` y guarda el ítem con `cantidad: 0` (además, en C4 `precioUnitario` llega como string `"5600"`).
 
-**Impacto:** carritos con cantidades inválidas que pueden romper totales.
-**Severidad propuesta:** media.
-**Evidencia:** `clase-06/informe-api-y-carga.md` (casos C2 y C4).
+**Resultado esperado:** según el contrato (`components.schemas.NuevoItem.properties.cantidad.minimum=1` + `paths./carritos/{carritoId}/items.post.responses.400`), debe responder `400` con esquema `Error`.
+
+**Impacto:** permite persistir carritos con cantidades inválidas (`0`) que pueden romper totales en consumidores. Severidad propuesta: media.
+
+**Evidencia:** `clase-06/informe-api-y-carga.md` (casos C2 y C4), `clase-06/resultados/coleccion.txt` y `clase-06/coleccion/C2 Cantidad cero 400.bru`.
 ```
 
-## Clase 6 · Issue C · etiqueta `performance`
+## Clase 6 · Issue C (#3) · etiqueta `performance`
 
 **Título:** `GET /productos/buscar: p95 = 402,35 ms con 20 VU, supera el umbral de 300 ms del contrato`
 
 ```markdown
-**Entorno:** k6 v1.4.2 y la API en la misma máquina, `http://localhost:4000`, `MODO=con-defectos` (30/11/2026).
+**Título:** GET /productos/buscar: p95 = 402,35 ms con 20 VU, supera el umbral de 300 ms del contrato
 
-**Perfil:** `GET /productos/buscar?q=remera`, rampa de 10 s, 30 s sostenido, bajada de 5 s, `sleep(1)`.
+**Entorno:** k6 `v1.4.2` y MiniModa API `1.0.0` (`MODO=con-defectos`) en la misma máquina, `http://localhost:4000` (30/11/2026).
 
-**Umbral:** `p(95) < 300 ms` y menos de 1 % de errores.
+**Pasos para reproducir:**
+1. Levantar la API local con `MODO=con-defectos node server.js`.
+2. Correr `k6 run -e VUS=1 carga.js`, `VUS=5` y `VUS=20` desde `clase-06/k6/` (rampa 10s, sostenido 30s, bajada 5s, `sleep(1)`, `GET /productos/buscar?q=remera`).
 
-| corrida | p95 | errores | umbrales |
-|---|---|---|---|
-| 1 VU | 49,33 ms | 0 % | ✓ |
-| 5 VU | 49,97 ms | 0 % | ✓ |
-| 20 VU | **402,35 ms** | 0 % | ✗ `p(95)<300` |
+**Resultado obtenido:**
+- `1 VU`: p95 = `49,33 ms` · errores `0 %` (`88/88` checks)
+- `5 VU`: p95 = `49,97 ms` · errores `0 %` (`372/372` checks)
+- `20 VU`: p95 = **`402,35 ms`** · errores `0 %` (`1160/1160` checks) → supera umbral (`exit 99`)
 
-**Limitación:** k6 y la API compartieron CPU y memoria, y fue una sola corrida por perfil.
-**Evidencia:** `clase-06/k6/resultados/` (`resumen-1-vu.txt`, `resumen-5-vu.txt`, `resumen-20-vu.txt`, `reporte-20-vu.html`).
+**Resultado esperado:** `p(95) < 300 ms` y `http_req_failed < 1 %` con 20 VU.
+
+**Impacto:** bajo concurrencia (20 VU) la latencia p95 crece ~8× respecto a 5 VU, degradando la búsqueda. *Limitación:* k6 y la API compartieron CPU y memoria.
+
+**Evidencia:** `clase-06/k6/carga.js`, `clase-06/k6/resultados/resumen-1-vu.txt`, `resumen-5-vu.txt`, `resumen-20-vu.txt` y `reporte-20-vu.html`.
 ```
 
 ---
