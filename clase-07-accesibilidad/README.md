@@ -1,4 +1,4 @@
-﻿# Clase 7 · Accesibilidad y testing visual · Ficha «Campera polar infantil»
+# Clase 7 · Accesibilidad y testing visual · Ficha «Campera polar infantil»
 
 **Alumna:** Ariane Somoza (arianesomoza) · **Fecha de las pruebas:** lunes 30 de noviembre de 2026, 11:47–11:55 (hora de Bolivia, UTC-4)
 
