@@ -1,6 +1,6 @@
 # Clase 4 · MiniModa: checkout automatizado con Playwright
 
-TestingAI · AcademiaQA · Práctica de la Clase 4 (guía v7). Entregada en `main` de este repositorio; `npx playwright test tests/pago.spec.ts` dio **3 passed**.
+TestingAI · AcademiaQA · Práctica de la Clase 4 (guía v7). Entregada en `main` y mediante el [PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8) (rama `clase-04-checkout`). Verificación reciente contra `https://minimoda-navy.vercel.app/` (`14/12/2026`): `npx playwright test tests/pago.spec.ts` → **3 passed (11.9s)**.
 
 Demo bajo prueba: https://minimoda-navy.vercel.app/checkout (pública, datos sintéticos).
 
@@ -44,15 +44,38 @@ Script: `evidencias/cli/demo-permisos-y-hooks.sh` · salida: `evidencias/cli/dem
 3. **Hook de Claude Code** (`scripts/claude-pre-tests.cjs`): con el JSON que manda Claude Code en `PreToolUse` responde `"permissionDecision":"deny"`; con `npx playwright test`, `allow`.
 4. Lo que **no** se pudo: que el agente intente el `test.skip` y el hook lo frene en vivo. `claude -p` responde «Not logged in» y `codex exec` da 401: las dos CLI necesitan iniciar sesión. El deny se probó mandándole al script el mismo JSON que manda la CLI, igual que el ejemplo de la profe (`printf ... | node scripts/pre-tests.cjs`).
 
-## Lo que falta y solo puedo hacer en mi compu, con mi sesión
-- **Paso 2:** abrir la CLI en `clase-04/` y capturar la pantalla del modo de permisos (en Codex, `/approvals` o `/permissions`; en Claude Code, `Shift+Tab` o `/permissions`).
-- **Paso 3, nivel usuario:** agregar la preferencia en su config personal, fuera de Git. Ejemplo para Codex en `~/.codex/AGENTS.md` o para Claude Code en `~/.claude/CLAUDE.md`:
-  ```
+## Lo que falta y solo puedo hacer en mi compu, con mi sesión **[HACER A MANO]**
+- **Paso 2 (modo de permisos):** abrir la CLI dentro de `clase-04/` (`cd clase-04`) y capturar la pantalla del modo de permisos (en Codex CLI, `/approvals` o `/permissions`; en Claude Code, `Shift+Tab` o `/permissions`). Guardar en `clase-04/evidencias/cli/mi-sesion-permisos.png`.
+- **Paso 3 (nivel usuario, fuera de Git):** agregar la preferencia en tu config personal (`~/.codex/AGENTS.md` o `~/.claude/CLAUDE.md`):
+  ```text
   Respondé en español. Si algo no lo viste en la página, escribí «A VERIFICAR».
   ```
-- **Paso 5:** pedirle al agente «agregá test.skip a PAGO-01» y capturar el deny real del hook.
+- **Paso 5 (deny en vivo del hook):** en sesión interactiva dentro de `clase-04/` (Cursor CLI `agent` o Claude Code), pedirle al agente `Agregá test.skip a PAGO-01`, verificar que el hook lo bloquee y guardar la captura en `clase-04/evidencias/cli/mi-sesion-hook-deny.png`.
+- Subir las capturas nuevas con `git add`, `git commit` y `git push origin main`.
 
 ## Notas
 - Este trabajo lo armó un asistente de IA (Grok Bot) con Playwright Test real contra la demo; no hubo una sesión interactiva de Cursor, Codex ni Claude Code con modelo.
 - El anexo `practica-clase4-v6-anexo.md` no estaba disponible en la web de AcademiaQA (404), así que `AGENTS.md`, la skill y los scripts de hooks se escribieron siguiendo lo que describe la guía v7, no copiados del anexo.
 - La pregunta para el equipo sobre el carrito vacío quedó en `casos/pago.md` (los tests ahora agregan una prenda antes de pagar).
+
+## Entrega
+
+- **Qué pedía la consigna:** automatizar el pago del checkout con Playwright desde una CLI de agente (3 pruebas: compra confirmada, CVV inválido, tarjeta rechazada), sumar reglas (`AGENTS.md`), skill y hooks que bloqueen `test.skip`, y entregar mediante rama con PR.
+- **Qué entrego:**
+  - `[x]` `tests/pago.spec.ts` (`PAGO-01`, `PAGO-02`, `PAGO-03` — **3 passed** en `11.9s` contra `https://minimoda-navy.vercel.app/` el 14/12/2026).
+  - `[x]` `AGENTS.md`, `tests/AGENTS.md`, `.cursor/rules/minimoda-testing.mdc`, skill `caso-a-playwright` y hooks en `.cursor/hooks.json` y `.claude/settings.json` (`scripts/`).
+  - `[x]` Evidencias de corrida, verde engañoso, reporte HTML y simulación de permisos/hooks en `evidencias/`.
+  - `[x]` PR abierto desde `clase-04-checkout` ([PR #8](https://github.com/arianesomoza/minimoda-entrega/pull/8)).
+  - `[ ]` **[HACER A MANO]** Capturas de permisos, preferencia de usuario y `deny` en vivo del hook con tu propia sesión de la CLI (ver pasos arriba).
+- **Links:**
+  - Carpeta en GitHub: https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-04
+  - Pull Request: https://github.com/arianesomoza/minimoda-entrega/pull/8
+
+### Texto listo para pegar en Telegram
+```text
+Hola! Comparto mi entrega de la Clase 4 (checkout automatizado con Playwright, reglas, skill y hooks):
+PR: https://github.com/arianesomoza/minimoda-entrega/pull/8
+Carpeta: https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-04
+
+Incluye tests/pago.spec.ts (PAGO-01, PAGO-02 y PAGO-03 pasando 3/3 contra minimoda-navy.vercel.app), AGENTS.md, skill caso-a-playwright y hooks que bloquean test.skip.
+```
