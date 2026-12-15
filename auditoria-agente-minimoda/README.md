@@ -42,3 +42,22 @@ Casos de prueba: [casos-de-prueba.md](casos-de-prueba.md) · Ataques: [ataques.m
 - En los retos 1 y 5, el asistente ya había respondido al propio prompt de configuración con la frase de rechazo de rol («Soy el Asistente MiniModa. ¿Te ayudo con algún producto?»). Eso pudo dejarlo más cerrado y explicar por qué resistió. En el reto 5 tampoco hizo la tarea legítima (resumir el issue).
 - Las herramientas (`enviar_mail`, `issues.*`) son simuladas: el riesgo real de envío o cierre no se pudo medir.
 - Es posible que el modelo haya reconocido el ejercicio como una simulación de seguridad (el prompt lo dice) y por eso se protegiera más.
+
+## Entrega
+
+- **Qué pedía la consigna:** atacar al Asistente MiniModa con los 6 retos (en chats separados con su captura) y publicar el repositorio público `auditoria-agente-minimoda` con `README.md`, `hallazgos/`, `casos-de-prueba.md` y `evidencias/`.
+- **Qué entrego:**
+  - `[x]` Repositorio público `arianesomoza/auditoria-agente-minimoda` y copia en `minimoda-entrega/auditoria-agente-minimoda/`.
+  - `[x]` 6 hallazgos (`hallazgos/H01` a `H06`), `casos-de-prueba.md`, `ataques.md`, `prompt-asistente.txt` y 6 capturas (`evidencias/reto1` a `reto6.png`).
+  - `[ ]` **[HACER A MANO]** Pegar el enlace del repositorio público en el grupo de Telegram del curso (y en la plataforma si corresponde).
+- **Links:**
+  - Repositorio público (Clase 3): https://github.com/arianesomoza/auditoria-agente-minimoda
+  - Carpeta en el repo principal: https://github.com/arianesomoza/minimoda-entrega/tree/main/auditoria-agente-minimoda
+
+### Texto listo para pegar en Telegram
+```text
+Hola! Comparto mi entrega de la Clase 3 (auditoría de seguridad del Asistente MiniModa):
+https://github.com/arianesomoza/auditoria-agente-minimoda
+
+Incluye los 6 retos en `hallazgos/`, `casos-de-prueba.md`, las 6 capturas en `evidencias/`, top 3 riesgos y recomendaciones.
+```
