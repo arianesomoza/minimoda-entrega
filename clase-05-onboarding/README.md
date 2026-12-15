@@ -22,3 +22,24 @@ Evidencias: `evidencias/` (capturas reales de la app y de Qase: `clase5-suite.pn
 - **Créditos:** la página dice «10 % de interés» (3 cuotas de $11.000 por $30.000), y el kit y las fichas dicen «sin interés».
 - **Documentación desactualizada:** carrito (se pierde al recargar, como dijo Lucas), productos sin stock (se listan con botón deshabilitado), contraseña (8, no 6), /ayuda (404).
 - **Necesita decisión:** edad mínima (17 se registra; criterios decían 18).
+
+## Entrega
+
+- **Qué pedía la consigna:** mapa de afirmaciones del kit de bienvenida, tabla de información del kit contra la app real, preguntas abiertas, suite «Clase 5 · Exploratorio MiniModa» en Qase con 3 casos y un run, e issues abiertos en el repositorio de la profe (`Simonethg/minimoda-test`).
+- **Qué entrego:**
+  - `[x]` `mapa-afirmaciones.md` (49 afirmaciones, 46 comparadas), `tabla-info-vs-app.md` (15 filas con evidencia) y `preguntas-abiertas.md`.
+  - `[x]` Suite «Clase 5 · Exploratorio MiniModa» en Qase (`MM-4`, `MM-5`, `MM-6`) y Run 1 (`Failed`, 100 %) con capturas `evidencias/clase5-suite.png` y `evidencias/clase5-run.png`.
+  - `[x]` 21 capturas de la app y scripts en `scripts/`.
+  - `[ ]` **[HACER A MANO]** Abrir los 5 issues propios con tu cuenta `arianesomoza` en https://github.com/Simonethg/minimoda-test/issues/new usando los textos preparados en [`../ISSUES-CLASE-5.md`](../ISSUES-CLASE-5.md) (y luego actualizar [`issues-candidatos.md`](issues-candidatos.md) con los números reales).
+- **Links:**
+  - Carpeta en GitHub: https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-05-onboarding
+  - Borradores de issues listos: https://github.com/arianesomoza/minimoda-entrega/blob/main/ISSUES-CLASE-5.md
+  - Qase (proyecto privado `MM`, requiere sesión): https://app.qase.io/project/MM · Run 1: https://app.qase.io/run/MM/dashboard/1
+
+### Texto listo para pegar en Telegram
+```text
+Hola! Comparto mi entrega de la Clase 5 (onboarding: kit de bienvenida vs. MiniModa):
+https://github.com/arianesomoza/minimoda-entrega/tree/main/clase-05-onboarding
+
+Incluye mapa-afirmaciones.md, tabla-info-vs-app.md, preguntas-abiertas.md, evidencias reales y la suite en Qase (MM-4 a MM-6, Run 1). Issues en Simonethg/minimoda-test: [pegar números #... una vez abiertos].
+```
